@@ -1,0 +1,2998 @@
+[
+ {
+  "ref": "vs-3001",
+  "slug": "cartable-lycee-camouflage-rose-vs-3001",
+  "category": "cartables",
+  "level": "lycee",
+  "orthopedic": false,
+  "name": {
+   "fr": "Cartable lycée Camouflage rose",
+   "en": "Backpack high school Pink camo",
+   "ar": "حقيبة مدرسية ثانوي تمويه وردي"
+  },
+  "description": {
+   "fr": "Ce cartable VERTEX accompagne votre enfant tout au long de l'année scolaire. Fabriqué en toile résistante avec une fermeture éclair renforcée, il propose plusieurs poches et compartiments pour organiser cahiers, trousse et affaires personnelles. Ses bretelles rembourrées et ajustables assurent un bon maintien et un grand confort de port. Un cartable solide et pratique pour un usage quotidien à l'école."
+  },
+  "price_min": 4900.0,
+  "price_max": 4900.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-3001-1",
+    "motif": {
+     "fr": "Camouflage rose",
+     "en": "Pink camo",
+     "ar": "تمويه وردي"
+    },
+    "price": 4900.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-lycee-vs-3001-1-1.jpg",
+     "sac-a-dos-lycee-vs-3001-1-2.jpg",
+     "sac-a-dos-lycee-vs-3001-1-3.jpg",
+     "sac-a-dos-lycee-vs-3001-1.jpg",
+     "sac-a-dos-lycee-vs-3001-2.jpg"
+    ],
+    "shopify_id": 15474562957423
+   }
+  ],
+  "image_count": 5
+ },
+ {
+  "ref": "vs-4757",
+  "slug": "cartable-primaire-orthopedique-vs-4757",
+  "category": "cartables",
+  "level": "primaire",
+  "orthopedic": true,
+  "name": {
+   "fr": "Cartable primaire orthopédique VS-4757",
+   "en": "Backpack primary ergonomic VS-4757",
+   "ar": "حقيبة مدرسية ابتدائي VS-4757"
+  },
+  "description": {
+   "fr": "Ce cartable primaire orthopédique accompagne les écoliers tout au long de l'année scolaire. Doté d'un dos ergonomique renforcé, il répartit le poids de façon équilibrée et soutient la posture de l'enfant. Confectionné en toile résistante avec une fermeture éclair renforcée, il propose plusieurs poches et compartiments pour organiser cahiers, trousse et goûter. Ses bretelles ajustables et rembourrées répartissent bien le poids sur le dos de l'enfant. Un cartable solide et pratique, pensé pour un usage intensif au quotidien."
+  },
+  "price_min": 5460.0,
+  "price_max": 5460.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4757-1",
+    "motif": {
+     "fr": "Lapin lilas",
+     "en": "Lilac bunny",
+     "ar": "أرنب ليلكي"
+    },
+    "price": 5460.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-1-2-3-annee-vs-4757-1.jpg"
+    ],
+    "shopify_id": 15394953986159
+   },
+   {
+    "sku": "VS-4757-2",
+    "motif": {
+     "fr": "Chat rose",
+     "en": "Pink kitty",
+     "ar": "قطة وردية"
+    },
+    "price": 5460.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4757-2-1.jpg"
+    ],
+    "shopify_id": 15394953855087
+   },
+   {
+    "sku": "VS-4757-3",
+    "motif": {
+     "fr": "Robot bleu nuit",
+     "en": "Navy robot",
+     "ar": "روبوت كحلي"
+    },
+    "price": 5460.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4757-3-1.jpg"
+    ],
+    "shopify_id": 15394953822319
+   },
+   {
+    "sku": "VS-4757-4",
+    "motif": {
+     "fr": "Astronaute bleu nuit",
+     "en": "Navy astronaut",
+     "ar": "رائد فضاء كحلي"
+    },
+    "price": 5460.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4757-4-1.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4757-4-2.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4757-4-3.jpg"
+    ],
+    "shopify_id": 15394953658479
+   }
+  ],
+  "image_count": 6
+ },
+ {
+  "ref": "vs-4758",
+  "slug": "cartable-primaire-orthopedique-vs-4758",
+  "category": "cartables",
+  "level": "primaire",
+  "orthopedic": true,
+  "name": {
+   "fr": "Cartable primaire orthopédique VS-4758",
+   "en": "Backpack primary ergonomic VS-4758",
+   "ar": "حقيبة مدرسية ابتدائي VS-4758"
+  },
+  "description": {
+   "fr": "Ce cartable primaire orthopédique accompagne les écoliers tout au long de l'année scolaire. Doté d'un dos ergonomique renforcé, il répartit le poids de façon équilibrée et soutient la posture de l'enfant. Confectionné en toile résistante avec une fermeture éclair renforcée, il propose plusieurs poches et compartiments pour organiser cahiers, trousse et goûter. Ses bretelles ajustables et rembourrées répartissent bien le poids sur le dos de l'enfant. Un cartable solide et pratique, pensé pour un usage intensif au quotidien."
+  },
+  "price_min": 6020.0,
+  "price_max": 6020.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4758-1",
+    "motif": {
+     "fr": "Console bleu nuit",
+     "en": "Navy console",
+     "ar": "كونسول كحلي"
+    },
+    "price": 6020.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-orthopedique-1-2-3-annee-vs-4758-1.jpg",
+     "sac-a-dos-primaire-orthopedique-1-2-3-annee-vs-4758-2.jpg",
+     "sac-a-dos-primaire-orthopedique-1-2-3-annee-vs-4758-3.jpg",
+     "sac-a-dos-primaire-orthopedique-1-2-3-annee-vs-4758-4.jpg"
+    ],
+    "shopify_id": 15394954936431
+   },
+   {
+    "sku": "VS-4758-2",
+    "motif": {
+     "fr": "Console bleu roi",
+     "en": "Royal blue console",
+     "ar": "كونسول أزرق"
+    },
+    "price": 6020.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-orthop-dique-1-2-3-ann-e-vs-4758-2-1.jpg",
+     "sac-a-dos-primaire-orthop-dique-1-2-3-ann-e-vs-4758-2-2.jpg",
+     "sac-a-dos-primaire-orthop-dique-1-2-3-ann-e-vs-4758-2-3.jpg",
+     "sac-a-dos-primaire-orthop-dique-1-2-3-ann-e-vs-4758-2-4.jpg"
+    ],
+    "shopify_id": 15394954870895
+   },
+   {
+    "sku": "VS-4758-3",
+    "motif": {
+     "fr": "Berlingot rose",
+     "en": "Pink milk",
+     "ar": "حليب وردي"
+    },
+    "price": 6020.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-orthop-dique-1-2-3-ann-e-vs-4758-3-1.jpg",
+     "sac-a-dos-primaire-orthop-dique-1-2-3-ann-e-vs-4758-3-2.jpg",
+     "sac-a-dos-primaire-orthop-dique-1-2-3-ann-e-vs-4758-3-3.jpg",
+     "sac-a-dos-primaire-orthop-dique-1-2-3-ann-e-vs-4758-3-4.jpg"
+    ],
+    "shopify_id": 15394954641519
+   },
+   {
+    "sku": "VS-4758-4",
+    "motif": {
+     "fr": "Donut mauve",
+     "en": "Mauve donut",
+     "ar": "دونات بنفسجي"
+    },
+    "price": 6020.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-orthop-dique-1-2-3-ann-e-vs-4758-4-1.jpg",
+     "sac-a-dos-primaire-orthop-dique-1-2-3-ann-e-vs-4758-4-2.jpg",
+     "sac-a-dos-primaire-orthop-dique-1-2-3-ann-e-vs-4758-4-3.jpg",
+     "sac-a-dos-primaire-orthop-dique-1-2-3-ann-e-vs-4758-4-4.jpg",
+     "sac-a-dos-primaire-orthop-dique-1-2-3-ann-e-vs-4758-4-5.jpg"
+    ],
+    "shopify_id": 15394954412143
+   }
+  ],
+  "image_count": 17
+ },
+ {
+  "ref": "vs-4760",
+  "slug": "cartable-college-vs-4760",
+  "category": "cartables",
+  "level": "cem",
+  "orthopedic": false,
+  "name": {
+   "fr": "Cartable collège VS-4760",
+   "en": "Backpack middle school VS-4760",
+   "ar": "حقيبة مدرسية متوسط VS-4760"
+  },
+  "description": {
+   "fr": "Ce sac à dos CEM accompagne les collégiens dans leur quotidien scolaire avec style et robustesse. Réalisé en toile résistante avec fermetures éclair renforcées, il dispose de plusieurs compartiments pour ranger classeurs, cahiers et affaires personnelles. Ses bretelles rembourrées et son dos ergonomique garantissent un confort de port toute la journée. Un sac à dos fiable, pensé pour suivre les années de moyen."
+  },
+  "price_min": 5880.0,
+  "price_max": 5880.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4760-1",
+    "motif": {
+     "fr": "Noir camouflage",
+     "en": "Camo black",
+     "ar": "أسود تمويه"
+    },
+    "price": 5880.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-cem-vs-4760-3-1.jpg"
+    ],
+    "shopify_id": 15431592050799
+   },
+   {
+    "sku": "VS-4760-2",
+    "motif": {
+     "fr": "Noir bandana",
+     "en": "Bandana black",
+     "ar": "أسود بنقشة"
+    },
+    "price": 5880.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-cem-vs-4760-2-1.jpg",
+     "sac-a-dos-cem-vs-4760-2-2.jpg"
+    ],
+    "shopify_id": 15431584645231
+   },
+   {
+    "sku": "VS-4760-3",
+    "motif": {
+     "fr": "Noir marbré",
+     "en": "Marbled black",
+     "ar": "أسود رخامي"
+    },
+    "price": 5880.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-vertex-cem-1.jpg"
+    ],
+    "shopify_id": 15414663348335
+   }
+  ],
+  "image_count": 4
+ },
+ {
+  "ref": "vs-4762",
+  "slug": "cartable-primaire-orthopedique-vs-4762",
+  "category": "cartables",
+  "level": "primaire",
+  "orthopedic": true,
+  "name": {
+   "fr": "Cartable primaire orthopédique VS-4762",
+   "en": "Backpack primary ergonomic VS-4762",
+   "ar": "حقيبة مدرسية ابتدائي VS-4762"
+  },
+  "description": {
+   "fr": "Ce cartable primaire orthopédique accompagne les écoliers tout au long de l'année scolaire. Doté d'un dos ergonomique renforcé, il répartit le poids de façon équilibrée et soutient la posture de l'enfant. Confectionné en toile résistante avec une fermeture éclair renforcée, il propose plusieurs poches et compartiments pour organiser cahiers, trousse et goûter. Ses bretelles ajustables et rembourrées répartissent bien le poids sur le dos de l'enfant. Un cartable solide et pratique, pensé pour un usage intensif au quotidien."
+  },
+  "price_min": 6020.0,
+  "price_max": 6020.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4762-1",
+    "motif": {
+     "fr": "Toast rose",
+     "en": "Pink toast",
+     "ar": "توست وردي"
+    },
+    "price": 6020.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-1-2-3-annee-vs-4762-1.jpg",
+     "sac-a-dos-primaire-1-2-3-annee-vs-4762-2.jpg",
+     "sac-a-dos-primaire-1-2-3-annee-vs-4762-3.jpg",
+     "sac-a-dos-primaire-1-2-3-annee-vs-4762-4.jpg"
+    ],
+    "shopify_id": 15394978725999
+   },
+   {
+    "sku": "VS-4762-2",
+    "motif": {
+     "fr": "Toast lilas",
+     "en": "Lilac toast",
+     "ar": "توست ليلكي"
+    },
+    "price": 6020.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4762-2-1.jpg"
+    ],
+    "shopify_id": 15394967486575
+   },
+   {
+    "sku": "VS-4762-3",
+    "motif": {
+     "fr": "Toast bleu & vert",
+     "en": "Blue & green toast",
+     "ar": "توست أزرق وأخضر"
+    },
+    "price": 6020.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4762-3-1.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4762-3-2.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4762-3-3.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4762-3-4.jpg"
+    ],
+    "shopify_id": 15394967257199
+   },
+   {
+    "sku": "VS-4762-4",
+    "motif": {
+     "fr": "Toast bleu & orange",
+     "en": "Blue & orange toast",
+     "ar": "توست أزرق وبرتقالي"
+    },
+    "price": 6020.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4762-4-1.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4762-4-2.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4762-4-3.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4762-4-4.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4762-4-5.jpg"
+    ],
+    "shopify_id": 15394967027823
+   }
+  ],
+  "image_count": 14
+ },
+ {
+  "ref": "vs-4772",
+  "slug": "cartable-primaire-premium-vs-4772",
+  "category": "cartables",
+  "level": "primaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Cartable primaire Premium",
+   "en": "Backpack primary Premium",
+   "ar": "حقيبة مدرسية ابتدائي بريميوم"
+  },
+  "description": {
+   "fr": "Ce sac à dos primaire orthopédique, adapté aux élèves de 1ère, 2ème et 3ème année, accompagne les plus jeunes écoliers dans leur quotidien scolaire. Doté d'un dos ergonomique renforcé, il répartit le poids de façon équilibrée et soutient la posture de l'enfant. Fabriqué en toile résistante et facile d'entretien, il dispose de plusieurs poches pratiques pour ranger cahiers, trousse et goûter. Ses bretelles rembourrées et réglables offrent un confort adapté aux petites épaules. Un sac à dos robuste et coloré, pensé pour les premières années de primaire."
+  },
+  "price_min": 6300.0,
+  "price_max": 6300.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4772",
+    "motif": null,
+    "price": 6300.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-1-2-3-annee-vs-4772-1.jpg",
+     "sac-a-dos-primaire-1-2-3-annee-vs-4772-2.jpg",
+     "sac-a-dos-primaire-1-2-3-annee-vs-4772-3.jpg"
+    ],
+    "shopify_id": 15414847832175
+   }
+  ],
+  "image_count": 3
+ },
+ {
+  "ref": "vs-4777",
+  "slug": "cartable-maternelle-vs-4777",
+  "category": "cartables",
+  "level": "prescolaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Cartable maternelle",
+   "en": "Backpack preschool",
+   "ar": "حقيبة مدرسية تحضيري"
+  },
+  "description": {
+   "fr": "Ce sac à dos VERTEX préscolaire est conçu pour accompagner les tout-petits dans leurs premiers pas à l'école. Fabriqué en toile résistante et facile à nettoyer, il offre un compartiment principal spacieux et des finitions solides adaptées à un usage quotidien. Ses bretelles rembourrées et ajustables assurent un confort optimal pour les petites épaules. Un choix pratique et robuste pour les parents à la recherche d'un sac à dos fiable pour le préscolaire."
+  },
+  "price_min": 2940.0,
+  "price_max": 2940.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4777-1",
+    "motif": {
+     "fr": "Dinosaures",
+     "en": "Dinosaurs",
+     "ar": "ديناصورات"
+    },
+    "price": 2940.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-prescolaire-vs-4777-1.jpg"
+    ],
+    "shopify_id": 15414994174063
+   },
+   {
+    "sku": "VS-4777-2",
+    "motif": {
+     "fr": "Patrouille rouge",
+     "en": "Red paw squad",
+     "ar": "فرقة الإنقاذ الحمراء"
+    },
+    "price": 2940.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-pr-scolaire-vs-4777-2-1.jpg"
+    ],
+    "shopify_id": 15414992076911
+   },
+   {
+    "sku": "VS-4777-3",
+    "motif": {
+     "fr": "Lapins rose",
+     "en": "Pink bunnies",
+     "ar": "أرانب وردية"
+    },
+    "price": 2940.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-pr-scolaire-vs-4777-3-1.jpg",
+     "sac-a-dos-pr-scolaire-vs-4777-3-2.jpg"
+    ],
+    "shopify_id": 15414990569583
+   }
+  ],
+  "image_count": 4
+ },
+ {
+  "ref": "vs-4780",
+  "slug": "cartable-primaire-vs-4780",
+  "category": "cartables",
+  "level": "primaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Cartable primaire VS-4780",
+   "en": "Backpack primary VS-4780",
+   "ar": "حقيبة مدرسية ابتدائي VS-4780"
+  },
+  "description": {
+   "fr": "Ce sac à dos primaire, adapté aux élèves de 1ère, 2ème et 3ème année, accompagne les plus jeunes écoliers dans leur quotidien scolaire. Fabriqué en toile résistante et facile d'entretien, il dispose de plusieurs poches pratiques pour ranger cahiers, trousse et goûter. Ses bretelles rembourrées et réglables offrent un confort adapté aux petites épaules. Un sac à dos robuste et coloré, pensé pour les premières années de primaire."
+  },
+  "price_min": 2800.0,
+  "price_max": 2800.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4780-1",
+    "motif": {
+     "fr": "Robot galaxie",
+     "en": "Galaxy robot",
+     "ar": "روبوت المجرة"
+    },
+    "price": 2800.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-1-2-3-annee-vs-4780-2-1.jpg"
+    ],
+    "shopify_id": 15414886137967
+   },
+   {
+    "sku": "VS-4780-2",
+    "motif": {
+     "fr": "Chatons lilas",
+     "en": "Lilac kittens",
+     "ar": "قطط ليلكية"
+    },
+    "price": 2800.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4780-3-1.jpg"
+    ],
+    "shopify_id": 15414866837615
+   },
+   {
+    "sku": "VS-4780-3",
+    "motif": {
+     "fr": "Lapin menthe",
+     "en": "Mint bunny",
+     "ar": "أرنب نعناعي"
+    },
+    "price": 2800.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4780-4-1.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4780-4-2.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4780-4-3.jpg"
+    ],
+    "shopify_id": 15414864183407
+   },
+   {
+    "sku": "VS-4780-4",
+    "motif": {
+     "fr": "Patrouille bleu",
+     "en": "Blue paw squad",
+     "ar": "فرقة الإنقاذ الزرقاء"
+    },
+    "price": 2800.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-1-2-3-annee-vs-4780-1.jpg",
+     "sac-a-dos-primaire-1-2-3-annee-vs-4780-2-1.jpg"
+    ],
+    "shopify_id": 15414889414767
+   }
+  ],
+  "image_count": 7
+ },
+ {
+  "ref": "vs-4784",
+  "slug": "cartable-primaire-vs-4784",
+  "category": "cartables",
+  "level": "primaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Cartable primaire VS-4784",
+   "en": "Backpack primary VS-4784",
+   "ar": "حقيبة مدرسية ابتدائي VS-4784"
+  },
+  "description": {
+   "fr": "Ce sac à dos primaire, adapté aux élèves de 3ᵉ, 4ᵉ et 5ᵉ année, accompagne votre enfant tout au long de l'année scolaire. Fabriqué en toile résistante avec fermeture éclair renforcée, il propose plusieurs poches pour organiser cahiers, trousse et goûter. Ses bretelles rembourrées et ajustables assurent un bon maintien et un grand confort de port. Un sac à dos solide et pratique pour affronter le quotidien de l'école primaire."
+  },
+  "price_min": 2800.0,
+  "price_max": 2800.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4784-1",
+    "motif": {
+     "fr": "Donuts rose",
+     "en": "Pink donuts",
+     "ar": "دونات وردي"
+    },
+    "price": 2800.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-3-4-5-annee-vs-4784-1.jpg"
+    ],
+    "shopify_id": 15394997928047
+   },
+   {
+    "sku": "VS-4784-2",
+    "motif": {
+     "fr": "Papillon lilas",
+     "en": "Lilac butterfly",
+     "ar": "فراشة ليلكية"
+    },
+    "price": 2800.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-3-4-5-ann-e-vs-4784-2-1.jpg"
+    ],
+    "shopify_id": 15394994290799
+   },
+   {
+    "sku": "VS-4784-3",
+    "motif": {
+     "fr": "Basket NBA",
+     "en": "NBA basketball",
+     "ar": "كرة السلة"
+    },
+    "price": 2800.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-3-4-5-ann-e-vs-4784-3-1.jpg"
+    ],
+    "shopify_id": 15394993438831
+   },
+   {
+    "sku": "VS-4784-4",
+    "motif": {
+     "fr": "Araignée noir",
+     "en": "Black spider",
+     "ar": "عنكبوت أسود"
+    },
+    "price": 2800.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-3-4-5-ann-e-vs-4784-4-1.jpg",
+     "sac-a-dos-primaire-3-4-5-ann-e-vs-4784-4-2.jpg",
+     "sac-a-dos-primaire-3-4-5-ann-e-vs-4784-4-3.jpg"
+    ],
+    "shopify_id": 15394992685167
+   }
+  ],
+  "image_count": 6
+ },
+ {
+  "ref": "vs-4785",
+  "slug": "cartable-primaire-vs-4785",
+  "category": "cartables",
+  "level": "primaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Cartable primaire VS-4785",
+   "en": "Backpack primary VS-4785",
+   "ar": "حقيبة مدرسية ابتدائي VS-4785"
+  },
+  "description": {
+   "fr": "Ce sac à dos primaire, adapté aux élèves de 3ᵉ, 4ᵉ et 5ᵉ année, accompagne votre enfant tout au long de l'année scolaire. Fabriqué en toile résistante avec fermeture éclair renforcée, il propose plusieurs poches pour organiser cahiers, trousse et goûter. Ses bretelles rembourrées et ajustables assurent un bon maintien et un grand confort de port. Un sac à dos solide et pratique pour affronter le quotidien de l'école primaire."
+  },
+  "price_min": 3920.0,
+  "price_max": 3920.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4785-1",
+    "motif": {
+     "fr": "Camouflage avion",
+     "en": "Jet camo",
+     "ar": "تمويه الطائرة"
+    },
+    "price": 3920.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-3-4-5-annee-vs-4785-1.jpg"
+    ],
+    "shopify_id": 15395012313199
+   },
+   {
+    "sku": "VS-4785-2",
+    "motif": {
+     "fr": "Papillons prune",
+     "en": "Plum butterflies",
+     "ar": "فراشات برقوقية"
+    },
+    "price": 3920.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-3-4-5-ann-e-vs-4785-2-1.jpg"
+    ],
+    "shopify_id": 15395011428463
+   },
+   {
+    "sku": "VS-4785-3",
+    "motif": {
+     "fr": "Fleurs turquoise",
+     "en": "Turquoise flowers",
+     "ar": "زهور فيروزية"
+    },
+    "price": 3920.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-3-4-5-ann-e-vs-4785-3-1.jpg"
+    ],
+    "shopify_id": 15395009593455
+   },
+   {
+    "sku": "VS-4785-4",
+    "motif": {
+     "fr": "Bolide Speedster",
+     "en": "Speedster car",
+     "ar": "سيارة سبيدستر"
+    },
+    "price": 3920.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-3-4-5-ann-e-vs-4785-4-1.jpg",
+     "sac-a-dos-primaire-3-4-5-ann-e-vs-4785-4-2.jpg",
+     "sac-a-dos-primaire-3-4-5-ann-e-vs-4785-4-3.jpg"
+    ],
+    "shopify_id": 15395008839791
+   }
+  ],
+  "image_count": 6
+ },
+ {
+  "ref": "vs-4787",
+  "slug": "cartable-primaire-vs-4787",
+  "category": "cartables",
+  "level": "primaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Cartable primaire VS-4787",
+   "en": "Backpack primary VS-4787",
+   "ar": "حقيبة مدرسية ابتدائي VS-4787"
+  },
+  "description": {
+   "fr": "Ce sac à dos primaire, adapté aux élèves de 3ᵉ, 4ᵉ et 5ᵉ année, accompagne votre enfant tout au long de l'année scolaire. Fabriqué en toile résistante avec fermeture éclair renforcée, il propose plusieurs poches pour organiser cahiers, trousse et goûter. Ses bretelles rembourrées et ajustables assurent un bon maintien et un grand confort de port. Un sac à dos solide et pratique pour affronter le quotidien de l'école primaire."
+  },
+  "price_min": 3920.0,
+  "price_max": 3920.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4787-1",
+    "motif": {
+     "fr": "Papillons rose poudré",
+     "en": "Powder pink butterflies",
+     "ar": "فراشات وردية"
+    },
+    "price": 3920.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-3-4-5-ann-e-vs-4787-2-1.jpg"
+    ],
+    "shopify_id": 15414838853743
+   },
+   {
+    "sku": "VS-4787-2",
+    "motif": {
+     "fr": "Galaxie pastel",
+     "en": "Pastel galaxy",
+     "ar": "مجرة باستيل"
+    },
+    "price": 3920.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-3-4-5-ann-e-vs-4787-3-1.jpg"
+    ],
+    "shopify_id": 15414836789359
+   },
+   {
+    "sku": "VS-4787-3",
+    "motif": {
+     "fr": "Triangles mauve",
+     "en": "Mauve triangles",
+     "ar": "مثلثات بنفسجية"
+    },
+    "price": 3920.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-3-4-5-ann-e-vs-4787-4-1.jpg",
+     "sac-a-dos-primaire-3-4-5-ann-e-vs-4787-4-2.jpg",
+     "sac-a-dos-primaire-3-4-5-ann-e-vs-4787-4-3.jpg"
+    ],
+    "shopify_id": 15414833021039
+   }
+  ],
+  "image_count": 5
+ },
+ {
+  "ref": "vs-4788",
+  "slug": "cartable-primaire-vs-4788",
+  "category": "cartables",
+  "level": "primaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Cartable primaire VS-4788",
+   "en": "Backpack primary VS-4788",
+   "ar": "حقيبة مدرسية ابتدائي VS-4788"
+  },
+  "description": {
+   "fr": "Ce sac à dos primaire, adapté aux élèves de 3ᵉ, 4ᵉ et 5ᵉ année, accompagne votre enfant tout au long de l'année scolaire. Fabriqué en toile résistante avec fermeture éclair renforcée, il propose plusieurs poches pour organiser cahiers, trousse et goûter. Ses bretelles rembourrées et ajustables assurent un bon maintien et un grand confort de port. Un sac à dos solide et pratique pour affronter le quotidien de l'école primaire."
+  },
+  "price_min": 4060.0,
+  "price_max": 4060.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4788-1",
+    "motif": {
+     "fr": "Bolide bleu nuit",
+     "en": "Navy speedster",
+     "ar": "سيارة كحلية"
+    },
+    "price": 4060.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-3-4-5-annee-vs-4788-1.jpg"
+    ],
+    "shopify_id": 15414771482735
+   },
+   {
+    "sku": "VS-4788-2",
+    "motif": {
+     "fr": "Basket NBA 2K26",
+     "en": "NBA 2K26",
+     "ar": "كرة السلة NBA"
+    },
+    "price": 4060.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-3-4-5-ann-e-vs-4788-3-1.jpg"
+    ],
+    "shopify_id": 15414739927151
+   },
+   {
+    "sku": "VS-4788-3",
+    "motif": {
+     "fr": "Donuts ciel",
+     "en": "Sky donuts",
+     "ar": "دونات سماوي"
+    },
+    "price": 4060.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-3-4-5-ann-e-vs-4788-4-1.jpg"
+    ],
+    "shopify_id": 15414736748655
+   }
+  ],
+  "image_count": 3
+ },
+ {
+  "ref": "vs-4790",
+  "slug": "cartable-college-vs-4790",
+  "category": "cartables",
+  "level": "cem",
+  "orthopedic": false,
+  "name": {
+   "fr": "Cartable collège VS-4790",
+   "en": "Backpack middle school VS-4790",
+   "ar": "حقيبة مدرسية متوسط VS-4790"
+  },
+  "description": {
+   "fr": "Ce sac à dos primaire, adapté aux élèves de 3ᵉ, 4ᵉ et 5ᵉ année, accompagne votre enfant tout au long de l'année scolaire. Fabriqué en toile résistante avec fermeture éclair renforcée, il propose plusieurs poches pour organiser cahiers, trousse et goûter. Ses bretelles rembourrées et ajustables assurent un bon maintien et un grand confort de port. Un sac à dos solide et pratique pour affronter le quotidien de l'école primaire."
+  },
+  "price_min": 3920.0,
+  "price_max": 3920.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4790-1",
+    "motif": {
+     "fr": "Chiné noir",
+     "en": "Heather black",
+     "ar": "أسود مموج"
+    },
+    "price": 3920.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-cem-vs-4790-1.jpg",
+     "sac-a-dos-cem-vs-4790-2-1.jpg",
+     "sac-a-dos-cem-vs-4790-3-1.jpg",
+     "sac-a-dos-cem-vs-4790-4-1.jpg",
+     "sac-a-dos-cem-vs-4790-4-2.jpg",
+     "sac-a-dos-cem-vs-4790-4-3.jpg"
+    ],
+    "shopify_id": 15414800482415
+   },
+   {
+    "sku": "VS-4790-2",
+    "motif": {
+     "fr": "Fleurs mauve",
+     "en": "Mauve flowers",
+     "ar": "زهور بنفسجية"
+    },
+    "price": 3920.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-cem-vs-4790-2-1.jpg"
+    ],
+    "shopify_id": 15414798024815
+   },
+   {
+    "sku": "VS-4790-3",
+    "motif": {
+     "fr": "Chiné gris & vert",
+     "en": "Heather grey & green",
+     "ar": "رمادي وأخضر"
+    },
+    "price": 3920.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-cem-vs-4790-3-1.jpg"
+    ],
+    "shopify_id": 15414792814703
+   },
+   {
+    "sku": "VS-4790-4",
+    "motif": {
+     "fr": "Chiné rose",
+     "en": "Heather pink",
+     "ar": "وردي مموج"
+    },
+    "price": 3920.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-cem-vs-4790-4-1.jpg",
+     "sac-a-dos-cem-vs-4790-4-2.jpg",
+     "sac-a-dos-cem-vs-4790-4-3.jpg"
+    ],
+    "shopify_id": 15414789537903
+   }
+  ],
+  "image_count": 11
+ },
+ {
+  "ref": "vs-4791",
+  "slug": "cartable-college-vs-4791",
+  "category": "cartables",
+  "level": "cem",
+  "orthopedic": false,
+  "name": {
+   "fr": "Cartable collège VS-4791",
+   "en": "Backpack middle school VS-4791",
+   "ar": "حقيبة مدرسية متوسط VS-4791"
+  },
+  "description": {
+   "fr": "Ce sac à dos VERTEX accompagne votre enfant tout au long de l'année scolaire avec style et robustesse. Fabriqué en toile résistante avec fermeture éclair renforcée, il propose plusieurs poches et compartiments pour organiser cahiers, trousse et affaires personnelles. Ses bretelles rembourrées et ajustables assurent un bon maintien et un grand confort de port. Un sac à dos solide et pratique pour un usage quotidien à l'école."
+  },
+  "price_min": 4620.0,
+  "price_max": 4620.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4791-1",
+    "motif": {
+     "fr": "XOXO noir",
+     "en": "Black XOXO",
+     "ar": "XOXO أسود"
+    },
+    "price": 4620.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-cem-vs-4791-4-1.jpg"
+    ],
+    "shopify_id": 15431420575855
+   },
+   {
+    "sku": "VS-4791-2",
+    "motif": {
+     "fr": "Ourson à pois",
+     "en": "Polka bear",
+     "ar": "دبدوب منقط"
+    },
+    "price": 4620.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-cem-vs-4791-1.jpg",
+     "sac-a-dos-cem-vs-4791-2-1.jpg",
+     "sac-a-dos-cem-vs-4791-3-1.jpg",
+     "sac-a-dos-cem-vs-4791-4-1.jpg",
+     "sac-a-dos-cem-vs-4791-2.jpg",
+     "sac-a-dos-cem-vs-4791-3.jpg"
+    ],
+    "shopify_id": 15431418478703
+   },
+   {
+    "sku": "VS-4791-3",
+    "motif": {
+     "fr": "Lapin lilas",
+     "en": "Lilac bunny",
+     "ar": "أرنب ليلكي"
+    },
+    "price": 4620.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-cem-vs-4791-2-1.jpg"
+    ],
+    "shopify_id": 15431412809839
+   },
+   {
+    "sku": "VS-4791-4",
+    "motif": {
+     "fr": "Ourson rose",
+     "en": "Pink bear",
+     "ar": "دبدوب وردي"
+    },
+    "price": 4620.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-cem-vs-4791-3-1.jpg"
+    ],
+    "shopify_id": 15431397802095
+   }
+  ],
+  "image_count": 9
+ },
+ {
+  "ref": "vs-4794",
+  "slug": "cartable-lycee-vs-4794",
+  "category": "cartables",
+  "level": "lycee",
+  "orthopedic": false,
+  "name": {
+   "fr": "Cartable lycée",
+   "en": "Backpack high school",
+   "ar": "حقيبة مدرسية ثانوي"
+  },
+  "description": {
+   "fr": "Ce sac à dos lycée est pensé pour les lycéens en quête d'un modèle à la fois pratique et résistant. Réalisé en toile durable avec fermetures éclair renforcées, il dispose de plusieurs compartiments pour ranger classeurs, cahiers et affaires personnelles. Ses bretelles rembourrées et son dos ergonomique garantissent un confort de port toute la journée. Un allié fiable pour suivre les cours avec style et organisation."
+  },
+  "price_min": 4900.0,
+  "price_max": 4900.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4794-1",
+    "motif": {
+     "fr": "Noir uni",
+     "en": "Solid black",
+     "ar": "أسود سادة"
+    },
+    "price": 4900.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-lyc-e-vs-4794-2-1.jpg",
+     "sac-a-dos-lyc-e-vs-4794-2-2.jpg"
+    ],
+    "shopify_id": 15431601029231
+   },
+   {
+    "sku": "VS-4794-2",
+    "motif": {
+     "fr": "Bleu nuit uni",
+     "en": "Solid navy",
+     "ar": "كحلي سادة"
+    },
+    "price": 4900.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-lycee-vs-4794-1.jpg",
+     "sac-a-dos-lycee-vs-4794-2.jpg"
+    ],
+    "shopify_id": 15414667509871
+   }
+  ],
+  "image_count": 4
+ },
+ {
+  "ref": "vs-4798",
+  "slug": "cartable-primaire-orthopedique-vs-4798",
+  "category": "cartables",
+  "level": "primaire",
+  "orthopedic": true,
+  "name": {
+   "fr": "Cartable primaire orthopédique VS-4798",
+   "en": "Backpack primary ergonomic VS-4798",
+   "ar": "حقيبة مدرسية ابتدائي VS-4798"
+  },
+  "description": {
+   "fr": "Ce sac à dos primaire, adapté aux élèves de 1ère, 2ème et 3ème année, accompagne les plus jeunes écoliers dans leur quotidien scolaire. Fabriqué en toile résistante et facile d'entretien, il dispose de plusieurs poches pratiques pour ranger cahiers, trousse et goûter. Ses bretelles rembourrées et réglables offrent un confort adapté aux petites épaules. Un sac à dos robuste et coloré, pensé pour les premières années de primaire."
+  },
+  "price_min": 4620.0,
+  "price_max": 4620.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4798-1",
+    "motif": {
+     "fr": "Lapines rose",
+     "en": "Pink bunnies",
+     "ar": "أرانب وردية"
+    },
+    "price": 4620.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-1-2-3-annee-vs-4798-1.jpg",
+     "sac-a-dos-primaire-1-2-3-annee-vs-4798-2.jpg",
+     "sac-a-dos-primaire-1-2-3-annee-vs-4798-3.jpg",
+     "sac-a-dos-primaire-1-2-3-annee-vs-4798-4.jpg"
+    ],
+    "shopify_id": 15395153215599
+   },
+   {
+    "sku": "VS-4798-2",
+    "motif": {
+     "fr": "Batman",
+     "en": "Batman",
+     "ar": "باتمان"
+    },
+    "price": 4620.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4798-2-1.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4798-2-2.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4798-2-3.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4798-2-4.jpg"
+    ],
+    "shopify_id": 15395150954607
+   },
+   {
+    "sku": "VS-4798-3",
+    "motif": {
+     "fr": "Rider bleu",
+     "en": "Blue rider",
+     "ar": "دراج أزرق"
+    },
+    "price": 4620.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4798-3-1.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4798-3-2.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4798-3-3.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4798-3-4.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4798-3-5.jpg"
+    ],
+    "shopify_id": 15395149643887
+   },
+   {
+    "sku": "VS-4798-4",
+    "motif": {
+     "fr": "Bébé arc-en-ciel",
+     "en": "Rainbow baby",
+     "ar": "طفلة قوس قزح"
+    },
+    "price": 4620.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4798-4-1.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4798-4-2.jpg",
+     "sac-a-dos-primaire-1-2-3-ann-e-vs-4798-4-3.jpg"
+    ],
+    "shopify_id": 15395148365935
+   }
+  ],
+  "image_count": 16
+ },
+ {
+  "ref": "jeu-allez-dis-le",
+  "slug": "jeu-allez-dis-le",
+  "category": "jeux-educatifs",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Jeu Allez, dis-le !",
+   "en": "Say It Game",
+   "ar": "لعبة هيا قولها"
+  },
+  "description": {
+   "fr": "Allez, dis-le ! est un jeu d'ambiance algérien plein de rires et de défis, pour les enfants dès 8 ans, les familles et les écoles. Plus de 280 mots en arabe classique et en dialecte, inspirés de notre parler et de nos traditions. Le but : faire deviner le mot à son équipe sans prononcer les mots interdits — gestes, mimes et bruitages strictement défendus. Les cartes « Ya Dara ! » pimentent la partie : les rouges infligent des gages, les vertes aident, avec du temps en plus ou le droit de passer un mot difficile. Idéal pour la communication, la répartie et l'esprit d'équipe.",
+   "ar": "هيا قولها! هي لعبة جماعية ترفيهية جزائرية مليئة بالضحك والتحدي! تناسب الأطفال من 8 سنوات فما فوق والعائلات والمدارس. أكثر من 280 كلمة بالفصحى والدارجة، مستوحاة من لهجتنا وتقاليدنا. هدفك؟ تشرح الكلمة لفريقك بدون ما تستعمل الكلمات الممنوعة، وممنوع تمامًا تستعمل الإشارات أو التمثيل أو “الميم”! وللزيادة في الحماس، كل فريق يسحب من بطاقات “يا دارا!”: •  الحمراء: تعطيك عقوبات، كيما تنقيص النقاط أو قواعد صعبة. •  الخضراء: تعاونك وتسهّل اللعب، كيما وقت إضافي أو تجاوز كلمة صعبة. اللعبة مثالية لتقوية مهارات التواصل، التعبير السريع، والذكاء الجماعي."
+  },
+  "price_min": 1800.0,
+  "price_max": 1800.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "JEU-ALLEZ-DIS-LE",
+    "motif": null,
+    "price": 1800.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "jeu-allez-dis-le-1.png",
+     "jeu-allez-dis-le-2.jpg",
+     "jeu-allez-dis-le-3.jpg",
+     "jeu-allez-dis-le-4.jpg"
+    ],
+    "shopify_id": 15474633113711
+   }
+  ],
+  "image_count": 4
+ },
+ {
+  "ref": "jeu-amou-yazid",
+  "slug": "jeu-amou-yazid",
+  "category": "jeux-educatifs",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Jeu Amou Yazid",
+   "en": "Amou Yazid Game",
+   "ar": "لعبة عمو يزيد"
+  },
+  "description": {
+   "fr": "Le jeu de cartes de l'émission Amou Yazid, le rendez-vous préféré des enfants algériens. « Réponds vite ! » : on pioche une carte, on lit la question et le plus rapide à répondre l'emporte. Les thèmes puisent dans la culture générale, la géographie et l'univers de l'émission — pour jouer en famille ou à l'école."
+  },
+  "price_min": 750.0,
+  "price_max": 750.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "JEU-AMOU-YAZID",
+    "motif": null,
+    "price": 750.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "jeu-amou-yazid-1.jpg",
+     "jeu-amou-yazid-2.jpg",
+     "jeu-amou-yazid-3.jpg",
+     "jeu-amou-yazid-4.jpg",
+     "jeu-amou-yazid-5.jpg"
+    ],
+    "shopify_id": 15474676203631
+   }
+  ],
+  "image_count": 5
+ },
+ {
+  "ref": "jeu-defi-des-mots",
+  "slug": "jeu-defi-des-mots",
+  "category": "jeux-educatifs",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Jeu Défi des Mots",
+   "en": "Word Challenge Game",
+   "ar": "لعبة تحدي الكلمات"
+  },
+  "description": {
+   "fr": "Défi des Mots est un jeu éducatif pour les enfants dès 4 ans, conçu pour développer le langage, la mémoire et les sens par le jeu. La boîte contient 102 cartes épaisses, résistantes à l'eau et à la déchirure, réparties en quatre familles de couleurs plus des cartes de mémoire visuelle et auditive : les jaunes enrichissent le vocabulaire avec les objets du quotidien, les bleues font travailler les contraires. La boîte rigide protège les cartes pendant des années.",
+   "ar": "حدي الكلمات هي لعبة تعليمية موجهة للأطفال من سن 4 سنوات فما فوق، مصممة خصيصًا لتنمية قدراتهم اللغوية، المعرفية، والحسية، من خلال اللعب الممتع والتفاعل مع البطاقات.  محتوى العلبة: •  102 بطاقة متينة بجودة عالية •  بطاقات مقسّمة إلى 4 ألوان تعليمية + بطاقات الذاكرة البصرية والسمعية •  مقاومة للتمزق والماء •  علبة صلبة تحافظ على البطاقات لسنوات  __________________  شرح تفصيلي للمجموعات:  البطاقات الصفراء (الأشياء اليومية): تساعد الطفل في تنمية المعجم اللغوي من خلال ربط الأشياء اليومية بأسمائها.  البطاقات الزرقاء (الأضداد): ترسّخ مفهوم الفهم الدلالي عبر تدريب الطفل على التمييز بين الصفات المتعاكسة.  البطاقات الخضراء (الكلمات على نفس الوزن): تنمّي الوعي الفونولوجي (Phonological Awareness)، وهو أحد أهم المؤشرات على نجاح الطفل في القراءة لاحقًا.  البطاقات الوردية (الأماكن): تُساعد على بناء قدرات التصنيف المنطقي والربط بين الشيء والمكان المناسب له.  بطاقات الذاكرة: • الذاكرة البصرية: يُعرض للطفل بطاقة بها صور عديدة لبضع ثوانٍ، ثم يُطلب منه تذكر ما رآه. ⟶ تُنمّي الذاكرة البصرية قصيرة المدى والانتباه للتفاصيل. • الذاكرة السمعية: يُقرأ للطفل قائمة كلمات، ثم يُطلب منه اختيار البطاقات المطابقة لما سمعه. ⟶ تعزز التمييز السمعي والانتباه الصوتي.  ____________  "
+  },
+  "price_min": 1800.0,
+  "price_max": 1800.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "JEU-DEFI-DES-MOTS",
+    "motif": null,
+    "price": 1800.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "jeu-defi-des-mots-1.jpg",
+     "jeu-defi-des-mots-2.jpg"
+    ],
+    "shopify_id": 15474649137263
+   }
+  ],
+  "image_count": 2
+ },
+ {
+  "ref": "jeu-l-ombre-et-la-moitie",
+  "slug": "jeu-l-ombre-et-la-moitie",
+  "category": "jeux-educatifs",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Jeu L'Ombre et la Moitié",
+   "en": "Shadow & Half Game",
+   "ar": "لعبة الظل والنصف"
+  },
+  "description": {
+   "fr": "L'Ombre et la Moitié, de Joy Factory, est un jeu visuel malin qui développe l'observation et la concentration. 102 cartes de qualité et deux types de défis : les cartes « moitié », où l'enfant reconstitue une image coupée en deux puis forme le mot inscrit au dos ; et les cartes « ombre », où chaque élément doit retrouver sa silhouette. Thèmes proposés : les légumes et les moyens de transport. Le jeu exerce l'analyse visuelle, l'association des parties et le lien entre l'image et le mot.",
+   "ar": "لعبة الظل والنصف – من Joy Factory لعبة بصرية ذكية لتنمية الإدراك والتركيز! تتكوّن اللعبة من 102 بطاقة عالية الجودة، مقسّمة إلى نوعين مختلفين من التحديات: ⸻  النوع الأول: بطاقات النصف  كل صورة مقسومة إلى نصفين، كل نصف في بطاقة مستقلة  على الطفل أن يركّب البطاقتين ليكوّن صورة كاملة  في ظهر البطاقات، توجد الحروف المكوّنة لاسم الصورة، ليكوّن الكلمة بعد تشكيل الصورة  هذه البطاقات تنمّي: • مهارة التحليل البصري • مهارة مطابقة الأجزاء • مهارة التمييز الحسي الحركي • وترسّخ العلاقة بين الصورة والكلمة  المواضيع المتوفرة: •  الخضروات •  وسائل النقل ⸻  النوع الثاني: بطاقات الظل  كل عنصر (حيوان – فاكهة – شيء يومي) عنده: • بطاقة صورة واقعية • بطاقة ظل (Silhouette)  على الطفل أن يطابق الصورة مع ظلها الصحيح  هذه البطاقات تنمّي: • التمييز البصري • التركيز والانتباه للتفاصيل • الذاكرة البصرية قصيرة المدى  المواضيع المتوفرة: •  الحيوانات •  الفواكه •  أشياء من الحياة اليومية ⸻  الفوائد التربوية: • تقوية التركيز • تنمية المهارات البصرية • تعزيز الربط بين الأشكال والمعاني • دعم الوعي المكاني ومهارات ما قبل الكتابة • مثالية للأطفال من عمر 3 إلى 8 سنوات ⸻  الجودة:  102 بطاقة صلبة، مغلفة ومضادة للتمزق والبلل  تصميم أنيق وألوان جذابة  علبة قوية تحافظ على البطاقات لأطول مدة  مناسبة للاستعمال المكثف في البيت، الروضة أو الجلسات العلاجية ⸻  لعبة الظل والنصف ليست مجرد لعبة… بل وسيلة تربوية ذكية تُرافق تطور طفلك وتدعم إدراكه البصري بطريقة ممتعة وتفاعلية"
+  },
+  "price_min": 1600.0,
+  "price_max": 1600.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "JEU-L-OMBRE-ET-LA-MOITIE",
+    "motif": null,
+    "price": 1600.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "jeu-l-ombre-et-la-moitie-1.jpg",
+     "jeu-l-ombre-et-la-moitie-2.jpg",
+     "jeu-l-ombre-et-la-moitie-3.jpg",
+     "jeu-l-ombre-et-la-moitie-4.jpg"
+    ],
+    "shopify_id": 15474663686255
+   }
+  ],
+  "image_count": 4
+ },
+ {
+  "ref": "jeu-monde-d-al-qods",
+  "slug": "jeu-monde-d-al-qods",
+  "category": "jeux-educatifs",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Jeu Monde d'Al-Qods",
+   "en": "World of Al-Quds Game",
+   "ar": "لعبة عالم قدس"
+  },
+  "description": {
+   "fr": "Monde d'Al-Qods est un jeu éducatif complet qui fait découvrir à l'enfant son environnement de façon ludique et interactive. Dans la boîte : un plateau à deux faces — cherche-et-trouve d'un côté, classement par familles de l'autre —, un guide détaillé et six types de cartes (dessins, photos réelles, familles, formes à colorier, noms et couleurs). L'enfant y apprend les légumes, les fruits, les vêtements, les fournitures scolaires, les animaux et les couleurs, en exerçant la mémoire, l'observation et le classement.",
+   "ar": "عالم قدس هي لعبة تعليمية متكاملة تساعد الطفل يتعرف على محيطو بطريقة ممتعة وتفاعلية.  محتويات اللعبة: • لوحة ذات وجهين: • وجه للبحث عن الأشياء داخل الدائرة  • وجه للتصنيف حسب المجموعات  • دليل استخدام فيه شرح مفصل وأهداف كل نشاط. • بطاقات متنوعة (6 أنواع):  صور كرتونية  صور حقيقية  بطاقات المجموعات  أشكال غير ملونة  المجموعات مكتوبة  ألوان وأجزاء من الصور + أسماء الأشياء  المجالات التعليمية: اللعبة تعرّف الطفل على:  الخضر  الفواكه  الملابس  الأدوات المدرسية  الحيوانات الألوان  الفوائد: تنمّي قدرات الطفل المعرفية، الذاكرة، الملاحظة، والتصنيف و العديد من المهارات الاساسية بطريقة ممتعة ومرحبة"
+  },
+  "price_min": 2900.0,
+  "price_max": 2900.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "JEU-MONDE-D-AL-QODS",
+    "motif": null,
+    "price": 2900.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "jeu-monde-d-al-qods-1.jpg",
+     "jeu-monde-d-al-qods-2.jpg",
+     "jeu-monde-d-al-qods-3.png",
+     "jeu-monde-d-al-qods-4.png",
+     "jeu-monde-d-al-qods-5.png",
+     "jeu-monde-d-al-qods-6.jpg"
+    ],
+    "shopify_id": 15474657132655
+   }
+  ],
+  "image_count": 6
+ },
+ {
+  "ref": "jeu-rais-el-bahr",
+  "slug": "jeu-rais-el-bahr",
+  "category": "jeux-educatifs",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Jeu Raïs El Bahr",
+   "en": "Rais El Bahr Game",
+   "ar": "لعبة رياس البحر"
+  },
+  "description": {
+   "fr": "Raïs El Bahr est un jeu de stratégie pour deux joueurs : chacun défie l'autre pour trouver le trésor en premier et devenir le meilleur raïs. On prépare la mine avec les cartes de bordure numérotées de 1 à 22, puis on mélange les cartes de terrain — le trésor, des bombes, des potions d'énergie, des potions dormantes et de fausses caches — posées face cachée dans ses limites. Observation, mémoire et audace décident du vainqueur.",
+   "ar": "لعبة رياس البحر في المنجم هي لعبة استراتيجية للأطفال ، يتم لعبها من قبل شخصين ، يتحدا بعضهما الآخر من يجد الكنز أولا و يكون رايس البحر الأفضل تبدأ اللعبة بتجهيز أرضية اللعب التي تتكون من : • بطاقات الحدود : التي تحدد حدود المنجم ، البطاقت مرقمة من 1 الى 22 ، يتم صفها في شكل مستطيل تباعا حسب التسلسل • بطاقات الأرضية : و تحتوي على الطاقات التالية: • بطاقة الكنز الاي يبحث عنها اللاعبون • بطاقات المفاجئات التي بينها قنابل و جرعات نشاط و جرعات منومة و كنوز فارغة و بطاقات بها مفاجئات أخرى كل بطاقة مكتوب بها ما تفعل يقوم اللاعبون بخلط بطاقات الأرضية مع بطاقة الكنز ، و وضعها مقلوبة داخل حدود المنجم • بطاقات المدخل : لكل لاعب بطاقة مدخل له الحرية في تحديد مكانها ضمن بطاقات الأرضية و وضعها لتحديد مكان دخوله للمنجم • بطاقات اللعب : و هي كالتالي : • بطاقات الطريق و هي بطاقات السكة الحديدية التي يقفها اللاعبون فوق ارضية اللعب و هم يبحثون عن الكنز في المنجم ، يبدأ رسم السكة الحديدية من بطاقة المدخل التي يختار مكانها اللاعب • بطاقات القدرة : يستعمل اللاعبون بطاقات تدعى بطاقات القدرة و هده البطاقات هي : • بطاقة القنبلة التي تمكنك من تدمير سكة حديدية واحدة للخصم • بطاقة إعادة البناء تعيد بناء سكة حديدة بعد تدميرها من الخصم • بطاقة المنظار : التي تمكنك من النضر بشكل منفرد لبطاقة من بطاقات الأرضية لمعرفة ما تحتها يتم خلط كل بطاقات اللعب بعد تجهيز الأرضية و اختيار المداخل و يتم وضع المجموعة بجانب الأرضية ، و يتم سحب 5 بطاقات لكل لاعب في بداية اللعبة ، و في كل دور يسمح للاعب باستخدام بطاقة طريق و بطاقة قدرة فقط ، او واحدة منهما ، و في كل دور يسحب اللاعب بطاقة من مجموعة بطاقات اللعب و يرسم اللاعبون طريقهم بحثين عن الكنز و مستخدمين ذكائهم في تحديد مكان الكنز و الفوز بلقب رايس البحر الأفضل"
+  },
+  "price_min": 1800.0,
+  "price_max": 1800.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "JEU-RAIS-EL-BAHR",
+    "motif": null,
+    "price": 1800.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "jeu-rais-el-bahr-1.jpg",
+     "jeu-rais-el-bahr-2.jpg",
+     "jeu-rais-el-bahr-3.jpg",
+     "jeu-rais-el-bahr-4.jpg",
+     "jeu-rais-el-bahr-5.jpg"
+    ],
+    "shopify_id": 15474606735471
+   }
+  ],
+  "image_count": 5
+ },
+ {
+  "ref": "vs-4698",
+  "slug": "lunch-bag-dinosaure-vs-4698",
+  "category": "lunch-bags",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Lunch bag Dinosaure",
+   "en": "Lunch bag Dinosaur",
+   "ar": "حقيبة طعام ديناصور"
+  },
+  "description": {
+   "fr": "Ce lunch bag isotherme VERTEX permet de transporter le repas ou le goûter de votre enfant en conservant une bonne température. Fabriqué en tissu résistant et facile à nettoyer, il se ferme par une fermeture éclair sécurisée et offre un espace de rangement pratique. Sa poignée solide facilite le transport à la main ou accroché au cartable. Idéal pour la cantine ou les sorties scolaires au quotidien."
+  },
+  "price_min": 3680.0,
+  "price_max": 3680.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4698",
+    "motif": null,
+    "price": 3680.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "lunch-bag-vetex-vs-4698-1.jpg",
+     "lunch-bag-vetex-vs-4698-2.jpg"
+    ],
+    "shopify_id": 15407671279727
+   }
+  ],
+  "image_count": 2
+ },
+ {
+  "ref": "vs-4699",
+  "slug": "lunch-bag-stream-on-vs-4699",
+  "category": "lunch-bags",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Lunch bag Stream On",
+   "en": "Lunch bag Stream On",
+   "ar": "حقيبة طعام ستريم أون"
+  },
+  "description": {
+   "fr": "Ce lunch bag isotherme VERTEX permet de transporter le repas ou le goûter de votre enfant en conservant une bonne température. Fabriqué en tissu résistant et facile à nettoyer, il se ferme par une fermeture éclair sécurisée et offre un espace de rangement pratique. Sa poignée solide facilite le transport à la main ou accroché au cartable. Idéal pour la cantine ou les sorties scolaires au quotidien."
+  },
+  "price_min": 3680.0,
+  "price_max": 3680.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4699",
+    "motif": null,
+    "price": 3680.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "lunch-bag-vetex-vs-4699-1.jpg",
+     "lunch-bag-vetex-vs-4699-2.jpg"
+    ],
+    "shopify_id": 15407672492143
+   }
+  ],
+  "image_count": 2
+ },
+ {
+  "ref": "vs-4700",
+  "slug": "lunch-bag-requins-vs-4700",
+  "category": "lunch-bags",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Lunch bag Requins",
+   "en": "Lunch bag Sharks",
+   "ar": "حقيبة طعام أسماك القرش"
+  },
+  "description": {
+   "fr": "Ce lunch bag isotherme VERTEX permet de transporter le repas ou le goûter de votre enfant en conservant une bonne température. Fabriqué en tissu résistant et facile à nettoyer, il se ferme par une fermeture éclair sécurisée et offre un espace de rangement pratique. Sa poignée solide facilite le transport à la main ou accroché au cartable. Idéal pour la cantine ou les sorties scolaires au quotidien."
+  },
+  "price_min": 3120.0,
+  "price_max": 3120.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4700",
+    "motif": null,
+    "price": 3120.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "lunch-bag-vetex-vs-4700-1.jpg",
+     "lunch-bag-vetex-vs-4700-2.jpg"
+    ],
+    "shopify_id": 15407678652527
+   }
+  ],
+  "image_count": 2
+ },
+ {
+  "ref": "vs-4701",
+  "slug": "lunch-bag-requin-orange-vs-4701",
+  "category": "lunch-bags",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Lunch bag Requin orange",
+   "en": "Lunch bag Orange shark",
+   "ar": "حقيبة طعام قرش برتقالي"
+  },
+  "description": {
+   "fr": "Ce lunch bag isotherme VERTEX permet de transporter le repas ou le goûter de votre enfant en conservant une bonne température. Fabriqué en tissu résistant et facile à nettoyer, il se ferme par une fermeture éclair sécurisée et offre un espace de rangement pratique. Sa poignée solide facilite le transport à la main ou accroché au cartable. Idéal pour la cantine ou les sorties scolaires au quotidien."
+  },
+  "price_min": 3120.0,
+  "price_max": 3120.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4701",
+    "motif": null,
+    "price": 3120.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "lunch-bag-vetex-vs-4701-1.jpg"
+    ],
+    "shopify_id": 15407679438959
+   }
+  ],
+  "image_count": 1
+ },
+ {
+  "ref": "vs-4702",
+  "slug": "lunch-bag-be-kind-vs-4702",
+  "category": "lunch-bags",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Lunch bag Be Kind",
+   "en": "Lunch bag Be Kind",
+   "ar": "حقيبة طعام بي كايند"
+  },
+  "description": {
+   "fr": "Ce lunch bag isotherme VERTEX permet de transporter le repas ou le goûter de votre enfant en conservant une bonne température. Fabriqué en tissu résistant et facile à nettoyer, il se ferme par une fermeture éclair sécurisée et offre un espace de rangement pratique. Sa poignée solide facilite le transport à la main ou accroché au cartable. Idéal pour la cantine ou les sorties scolaires au quotidien."
+  },
+  "price_min": 3680.0,
+  "price_max": 3680.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4702",
+    "motif": null,
+    "price": 3680.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "lunch-bag-vetex-vs-4702-1.jpg",
+     "lunch-bag-vetex-vs-4702-2.jpg"
+    ],
+    "shopify_id": 15407671672943
+   }
+  ],
+  "image_count": 2
+ },
+ {
+  "ref": "vs-4703",
+  "slug": "lunch-bag-licornes-vs-4703",
+  "category": "lunch-bags",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Lunch bag Licornes",
+   "en": "Lunch bag Unicorns",
+   "ar": "حقيبة طعام وحيد القرن"
+  },
+  "description": {
+   "fr": "Ce lunch bag isotherme VERTEX permet de transporter le repas ou le goûter de votre enfant en conservant une bonne température. Fabriqué en tissu résistant et facile à nettoyer, il se ferme par une fermeture éclair sécurisée et offre un espace de rangement pratique. Sa poignée solide facilite le transport à la main ou accroché au cartable. Idéal pour la cantine ou les sorties scolaires au quotidien."
+  },
+  "price_min": 3120.0,
+  "price_max": 3120.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4703",
+    "motif": null,
+    "price": 3120.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "lunch-bag-vetex-vs-4703-1.jpg",
+     "lunch-bag-vetex-vs-4703-2.jpg",
+     "lunch-bag-vetex-vs-4703-3.jpg"
+    ],
+    "shopify_id": 15407676227695
+   }
+  ],
+  "image_count": 3
+ },
+ {
+  "ref": "vs-4704",
+  "slug": "lunch-bag-ourson-good-vs-4704",
+  "category": "lunch-bags",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Lunch bag Ourson Good",
+   "en": "Lunch bag Good bear",
+   "ar": "حقيبة طعام دبدوب"
+  },
+  "description": {
+   "fr": "Ce lunch bag isotherme VERTEX permet de transporter le repas ou le goûter de votre enfant en conservant une bonne température. Fabriqué en tissu résistant et facile à nettoyer, il se ferme par une fermeture éclair sécurisée et offre un espace de rangement pratique. Sa poignée solide facilite le transport à la main ou accroché au cartable. Idéal pour la cantine ou les sorties scolaires au quotidien."
+  },
+  "price_min": 3680.0,
+  "price_max": 3680.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4704",
+    "motif": null,
+    "price": 3680.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "lunch-bag-vetex-vs-4704-1.jpg",
+     "lunch-bag-vetex-vs-4704-2.jpg"
+    ],
+    "shopify_id": 15407673639023
+   }
+  ],
+  "image_count": 2
+ },
+ {
+  "ref": "vs-4705",
+  "slug": "lunch-bag-chaton-vs-4705",
+  "category": "lunch-bags",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Lunch bag Chaton",
+   "en": "Lunch bag Kitten",
+   "ar": "حقيبة طعام قطة"
+  },
+  "description": {
+   "fr": "Ce lunch bag isotherme VERTEX permet de transporter le repas ou le goûter de votre enfant en conservant une bonne température. Fabriqué en tissu résistant et facile à nettoyer, il se ferme par une fermeture éclair sécurisée et offre un espace de rangement pratique. Sa poignée solide facilite le transport à la main ou accroché au cartable. Idéal pour la cantine ou les sorties scolaires au quotidien."
+  },
+  "price_min": 3680.0,
+  "price_max": 3680.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-4705",
+    "motif": null,
+    "price": 3680.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "lunch-bag-vetex-vs-4705-1.jpg",
+     "lunch-bag-vetex-vs-4705-2.jpg"
+    ],
+    "shopify_id": 15407669477487
+   }
+  ],
+  "image_count": 2
+ },
+ {
+  "ref": "bl-049",
+  "slug": "tablier-college-blanc-boutonne-bl-049",
+  "category": "tabliers",
+  "level": "cem",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier collège blanc boutonné",
+   "en": "School apron middle school buttoned",
+   "ar": "مئزر مدرسي متوسط بأزرار"
+  },
+  "description": {
+   "fr": "Ce tablier blanc CEM, adapté aux élèves de 10 à 14 ans, protège les vêtements de votre enfant pendant les activités scolaires et créatives. Fabriqué en tissu résistant et facile d'entretien, il se ferme facilement par des boutons-pression à l'avant. Sa coupe, pensée pour cet âge, offre confort et liberté de mouvement toute la journée. Un tablier pratique, conçu pour durer toute l'année scolaire."
+  },
+  "price_min": 2480.0,
+  "price_max": 2480.0,
+  "ages": [
+   "10 ans",
+   "12 ans",
+   "14 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "BL-049",
+    "motif": null,
+    "price": 2480.0,
+    "ages": [
+     "10 ans",
+     "12 ans",
+     "14 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-blanc-cem-10-12-14-ans-ref-bl-049-1.jpg",
+     "tablier-blanc-cem-10-12-14-ans-ref-bl-049-2.jpg",
+     "tablier-blanc-cem-10-12-14-ans-ref-bl-049-3.jpg",
+     "tablier-blanc-cem-10-12-14-ans-ref-bl-049-4.jpg",
+     "tablier-blanc-cem-10-12-14-ans-ref-bl-049-5.jpg"
+    ],
+    "shopify_id": 15433346023535
+   }
+  ],
+  "image_count": 5
+ },
+ {
+  "ref": "bl-052",
+  "slug": "tablier-primaire-bleu-a-capuche-zippe-bl-052",
+  "category": "tabliers",
+  "level": "primaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier primaire bleu à capuche zippé",
+   "en": "School apron primary zipped hoodie",
+   "ar": "مئزر مدرسي ابتدائي بقبعة وسحاب"
+  },
+  "description": {
+   "fr": "Ce tablier bleu pour le primaire protège les vêtements de votre enfant, âgé de 6 à 10 ans, pendant les activités scolaires et créatives. Confectionné dans un tissu résistant et facile à entretenir, il se ferme aisément grâce à ses boutons pressions à l'avant. Sa coupe adaptée aux enfants de cet âge offre confort et liberté de mouvement toute la journée. Un tablier pratique, pensé pour durer toute l'année scolaire."
+  },
+  "price_min": 2400.0,
+  "price_max": 2400.0,
+  "ages": [
+   "6 ans",
+   "8 ans",
+   "10 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "BL-052",
+    "motif": null,
+    "price": 2400.0,
+    "ages": [
+     "6 ans",
+     "8 ans",
+     "10 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-052-1.jpg",
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-052-2.jpg",
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-052-3.jpg",
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-052-4.jpg",
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-052-5.jpg",
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-052-6.jpg"
+    ],
+    "shopify_id": 15395214753903
+   }
+  ],
+  "image_count": 6
+ },
+ {
+  "ref": "bl-065",
+  "slug": "tablier-college-blanc-a-capuche-zippe-bl-065",
+  "category": "tabliers",
+  "level": "cem",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier collège blanc à capuche zippé BL-065",
+   "en": "School apron middle school zipped hoodie BL-065",
+   "ar": "مئزر مدرسي متوسط بقبعة وسحاب BL-065"
+  },
+  "description": {
+   "fr": "Ce tablier blanc CEM, adapté aux élèves de 10 à 14 ans, protège les vêtements de votre enfant pendant les activités scolaires et créatives. Fabriqué en tissu résistant et facile d'entretien, il se ferme facilement par des boutons-pression à l'avant. Sa coupe, pensée pour cet âge, offre confort et liberté de mouvement toute la journée. Un tablier pratique, conçu pour durer toute l'année scolaire."
+  },
+  "price_min": 2480.0,
+  "price_max": 2480.0,
+  "ages": [
+   "10 ans",
+   "12 ans",
+   "14 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "BL-065",
+    "motif": null,
+    "price": 2480.0,
+    "ages": [
+     "10 ans",
+     "12 ans",
+     "14 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-blanc-cem-10-12-14-ans-ref-bl-065-1.jpg",
+     "tablier-blanc-cem-10-12-14-ans-ref-bl-065-2.jpg",
+     "tablier-blanc-cem-10-12-14-ans-ref-bl-065-3.jpg",
+     "tablier-blanc-cem-10-12-14-ans-ref-bl-065-4.jpg",
+     "tablier-blanc-cem-10-12-14-ans-ref-bl-065-5.jpg",
+     "tablier-blanc-cem-10-12-14-ans-ref-bl-065-6.jpg"
+    ],
+    "shopify_id": 15433323905135
+   }
+  ],
+  "image_count": 6
+ },
+ {
+  "ref": "bl-066",
+  "slug": "tablier-creche-bleu-salopette-bicolore-bl-066",
+  "category": "tabliers",
+  "level": "creche",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier crèche bleu salopette bicolore",
+   "en": "School apron nursery two-tone pinafore",
+   "ar": "مئزر مدرسي حضانة مريلة بلونين"
+  },
+  "description": {
+   "fr": "Ce tablier bleu pour la crèche protège les vêtements des tout-petits pendant les activités et jeux de la journée. Confectionné dans un tissu doux, résistant et facile à entretenir, il se ferme aisément grâce à ses boutons pressions à l'avant. Sa coupe adaptée aux tout-petits offre confort et liberté de mouvement. Un tablier pratique et durable, idéal pour la crèche au quotidien."
+  },
+  "price_min": 2150.0,
+  "price_max": 2150.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "BL-066",
+    "motif": null,
+    "price": 2150.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "tablier-bleu-creche-ref-bl-066-1.jpg",
+     "tablier-bleu-creche-ref-bl-066-2.jpg",
+     "tablier-bleu-creche-ref-bl-066-3.jpg",
+     "tablier-bleu-creche-ref-bl-066-4.jpg"
+    ],
+    "shopify_id": 15395222814831
+   }
+  ],
+  "image_count": 4
+ },
+ {
+  "ref": "bl-068",
+  "slug": "tablier-maternelle-bleu-classique-boutonne-bl-068",
+  "category": "tabliers",
+  "level": "prescolaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier maternelle bleu classique boutonné",
+   "en": "School apron preschool classic buttoned",
+   "ar": "مئزر مدرسي تحضيري كلاسيكي بأزرار"
+  },
+  "description": {
+   "fr": "Ce tablier bleu préscolaire, adapté aux enfants de 4 à 6 ans, protège leurs vêtements pendant les activités créatives et scolaires. Réalisé dans un tissu résistant et facile à laver, il se ferme simplement grâce à ses boutons pressions à l'avant. Sa coupe pensée pour les jeunes enfants garantit confort et liberté de mouvement. Un tablier pratique et durable pour accompagner les premières années d'école."
+  },
+  "price_min": 2200.0,
+  "price_max": 2200.0,
+  "ages": [
+   "4 ans",
+   "5 ans",
+   "6 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "BL-068",
+    "motif": null,
+    "price": 2200.0,
+    "ages": [
+     "4 ans",
+     "5 ans",
+     "6 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-bleu-prescolaire-5-6-ans-ref-bl-068-1.jpg",
+     "tablier-bleu-prescolaire-5-6-ans-ref-bl-068-2.jpg",
+     "tablier-bleu-prescolaire-5-6-ans-ref-bl-068-3.jpg",
+     "tablier-bleu-prescolaire-5-6-ans-ref-bl-068-4.jpg"
+    ],
+    "shopify_id": 15395218718831
+   }
+  ],
+  "image_count": 4
+ },
+ {
+  "ref": "bl-069",
+  "slug": "tablier-primaire-bleu-epaules-contrastees-bl-069",
+  "category": "tabliers",
+  "level": "primaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier primaire bleu épaules contrastées",
+   "en": "School apron primary contrast shoulders",
+   "ar": "مئزر مدرسي ابتدائي بأكتاف مغايرة"
+  },
+  "description": {
+   "fr": "Ce tablier bleu préscolaire, adapté aux enfants de 5 à 6 ans, protège leurs vêtements pendant les activités créatives et scolaires. Réalisé dans un tissu résistant et facile à laver, il se ferme simplement grâce à ses boutons pressions à l'avant. Sa coupe pensée pour les jeunes enfants garantit confort et liberté de mouvement. Un tablier pratique et durable pour accompagner les premières années d'école."
+  },
+  "price_min": 2400.0,
+  "price_max": 2400.0,
+  "ages": [
+   "6 ans",
+   "8 ans",
+   "10 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "BL-069",
+    "motif": null,
+    "price": 2400.0,
+    "ages": [
+     "6 ans",
+     "8 ans",
+     "10 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-bleu-prescolaire-5-6-ans-ref-bl-069-1.jpg",
+     "tablier-bleu-prescolaire-5-6-ans-ref-bl-069-2.jpg",
+     "tablier-bleu-prescolaire-5-6-ans-ref-bl-069-3.jpg",
+     "tablier-bleu-prescolaire-5-6-ans-ref-bl-069-4.jpg"
+    ],
+    "shopify_id": 15395221110895
+   }
+  ],
+  "image_count": 4
+ },
+ {
+  "ref": "bl-070",
+  "slug": "tablier-primaire-bleu-zippe-bl-070",
+  "category": "tabliers",
+  "level": "primaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier primaire bleu zippé",
+   "en": "School apron primary zipped",
+   "ar": "مئزر مدرسي ابتدائي بسحاب"
+  },
+  "description": {
+   "fr": "Ce tablier bleu primaire, adapté aux enfants de 6 à 10 ans, protège les vêtements de votre enfant pendant les activités scolaires et créatives. Fabriqué en tissu résistant et facile d'entretien, il se ferme facilement par des boutons-pression à l'avant. Sa coupe, pensée pour cet âge, offre confort et liberté de mouvement toute la journée. Un tablier pratique, conçu pour durer toute l'année scolaire."
+  },
+  "price_min": 2400.0,
+  "price_max": 2400.0,
+  "ages": [
+   "6 ans",
+   "8 ans",
+   "10 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "BL-070",
+    "motif": null,
+    "price": 2400.0,
+    "ages": [
+     "6 ans",
+     "8 ans",
+     "10 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-070-1.jpg",
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-070-2.jpg",
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-070-3.jpg",
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-070-4.jpg"
+    ],
+    "shopify_id": 15433243689071
+   }
+  ],
+  "image_count": 4
+ },
+ {
+  "ref": "bl-071",
+  "slug": "tablier-primaire-bleu-bandouliere-bl-071",
+  "category": "tabliers",
+  "level": "primaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier primaire bleu bandoulière",
+   "en": "School apron primary cross strap",
+   "ar": "مئزر مدرسي ابتدائي بحمالة"
+  },
+  "description": {
+   "fr": "Ce tablier bleu primaire, adapté aux enfants de 6 à 10 ans, protège les vêtements de votre enfant pendant les activités scolaires et créatives. Fabriqué en tissu résistant et facile d'entretien, il se ferme facilement par des boutons-pression à l'avant. Sa coupe, pensée pour cet âge, offre confort et liberté de mouvement toute la journée. Un tablier pratique, conçu pour durer toute l'année scolaire."
+  },
+  "price_min": 2400.0,
+  "price_max": 2400.0,
+  "ages": [
+   "6 ans",
+   "8 ans",
+   "10 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "BL-071",
+    "motif": null,
+    "price": 2400.0,
+    "ages": [
+     "6 ans",
+     "8 ans",
+     "10 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-071-1.jpg",
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-071-2.jpg",
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-071-3.jpg"
+    ],
+    "shopify_id": 15433251881071
+   }
+  ],
+  "image_count": 3
+ },
+ {
+  "ref": "bl-081",
+  "slug": "tablier-primaire-bleu-col-polo-bl-081",
+  "category": "tabliers",
+  "level": "primaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier primaire bleu col polo",
+   "en": "School apron primary polo collar",
+   "ar": "مئزر مدرسي ابتدائي بياقة بولو"
+  },
+  "description": {
+   "fr": "Ce tablier bleu primaire, adapté aux enfants de 6 à 10 ans, protège les vêtements de votre enfant pendant les activités scolaires et créatives. Fabriqué en tissu résistant et facile d'entretien, il se ferme facilement par des boutons-pression à l'avant. Sa coupe, pensée pour cet âge, offre confort et liberté de mouvement toute la journée. Un tablier pratique, conçu pour durer toute l'année scolaire."
+  },
+  "price_min": 2400.0,
+  "price_max": 2400.0,
+  "ages": [
+   "6 ans",
+   "8 ans",
+   "10 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "BL-081",
+    "motif": null,
+    "price": 2400.0,
+    "ages": [
+     "6 ans",
+     "8 ans",
+     "10 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-081-1.jpg",
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-081-2.jpg",
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-081-3.jpg",
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-081-4.jpg",
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-081-5.jpg",
+     "tablier-bleu-primaire-6-8-10-ans-ref-bl-081-6.jpg"
+    ],
+    "shopify_id": 15433259614319
+   }
+  ],
+  "image_count": 6
+ },
+ {
+  "ref": "bl-087",
+  "slug": "tablier-lycee-blanc-chemise-a-col-bl-087",
+  "category": "tabliers",
+  "level": "lycee",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier lycée blanc chemise à col",
+   "en": "School apron high school collared shirt",
+   "ar": "مئزر مدرسي ثانوي قميص بياقة"
+  },
+  "description": {
+   "fr": "Ce tablier blanc pour garçon lycée, adapté aux élèves de 15 à 17 ans, protège les vêtements de votre enfant pendant les activités scolaires et créatives. Fabriqué en tissu résistant et facile d'entretien, il se ferme facilement par des boutons-pression à l'avant. Sa coupe, pensée pour cet âge, offre confort et liberté de mouvement toute la journée. Un tablier pratique, conçu pour durer toute l'année scolaire."
+  },
+  "price_min": 2690.0,
+  "price_max": 2690.0,
+  "ages": [
+   "15 ans",
+   "16 ans",
+   "17 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "BL-087",
+    "motif": null,
+    "price": 2690.0,
+    "ages": [
+     "15 ans",
+     "16 ans",
+     "17 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-blanc-pour-garcon-lycee-15-16-17-ans-ref-bl-087-1.jpg",
+     "tablier-blanc-pour-garcon-lycee-15-16-17-ans-ref-bl-087-2.jpg",
+     "tablier-blanc-pour-garcon-lycee-15-16-17-ans-ref-bl-087-3.jpg",
+     "tablier-blanc-pour-garcon-lycee-15-16-17-ans-ref-bl-087-4.jpg",
+     "tablier-blanc-pour-garcon-lycee-15-16-17-ans-ref-bl-087-5.jpg",
+     "tablier-blanc-pour-garcon-lycee-15-16-17-ans-ref-bl-087-6.jpg"
+    ],
+    "shopify_id": 15433395667055
+   }
+  ],
+  "image_count": 6
+ },
+ {
+  "ref": "rs-054",
+  "slug": "tablier-creche-rose-salopette-bicolore-rs-054",
+  "category": "tabliers",
+  "level": "creche",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier crèche rose salopette bicolore",
+   "en": "School apron nursery two-tone pinafore",
+   "ar": "مئزر مدرسي حضانة مريلة بلونين"
+  },
+  "description": {
+   "fr": "Ce tablier rose pour la crèche protège les vêtements des tout-petits pendant les activités et jeux de la journée. Confectionné dans un tissu doux, résistant et facile à entretenir, il se ferme aisément grâce à ses boutons pressions à l'avant. Sa coupe adaptée aux tout-petits offre confort et liberté de mouvement. Un tablier pratique et durable, idéal pour la crèche au quotidien."
+  },
+  "price_min": 2150.0,
+  "price_max": 2150.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "RS-054",
+    "motif": null,
+    "price": 2150.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "tablier-rose-creche-ref-rs-054-1.jpg",
+     "tablier-rose-creche-ref-rs-054-2.jpg",
+     "tablier-rose-creche-ref-rs-054-3.jpg",
+     "tablier-rose-creche-ref-rs-054-4.jpg"
+    ],
+    "shopify_id": 15395227074671
+   }
+  ],
+  "image_count": 4
+ },
+ {
+  "ref": "rs-057",
+  "slug": "tablier-primaire-rose-a-capuche-zippe-rs-057",
+  "category": "tabliers",
+  "level": "primaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier primaire rose à capuche zippé",
+   "en": "School apron primary zipped hoodie",
+   "ar": "مئزر مدرسي ابتدائي بقبعة وسحاب"
+  },
+  "description": {
+   "fr": "Ce tablier rose pour le primaire protège les vêtements de votre enfant, âgé de 6 à 10 ans, pendant les activités scolaires et créatives. Confectionné dans un tissu résistant et facile à entretenir, il se ferme aisément grâce à ses boutons pressions à l'avant. Sa coupe adaptée aux enfants de cet âge offre confort et liberté de mouvement toute la journée. Un tablier pratique, pensé pour durer toute l'année scolaire."
+  },
+  "price_min": 2400.0,
+  "price_max": 2400.0,
+  "ages": [
+   "6 ans",
+   "8 ans",
+   "10 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "RS-057",
+    "motif": null,
+    "price": 2400.0,
+    "ages": [
+     "6 ans",
+     "8 ans",
+     "10 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-057-1.jpg",
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-057-2.jpg",
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-057-3.jpg",
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-057-4.jpg",
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-057-5.jpg"
+    ],
+    "shopify_id": 15395228614767
+   }
+  ],
+  "image_count": 5
+ },
+ {
+  "ref": "rs-071",
+  "slug": "tablier-college-blanc-a-capuche-zippe-rs-071",
+  "category": "tabliers",
+  "level": "cem",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier collège blanc à capuche zippé RS-071",
+   "en": "School apron middle school zipped hoodie RS-071",
+   "ar": "مئزر مدرسي متوسط بقبعة وسحاب RS-071"
+  },
+  "description": {
+   "fr": "Ce tablier blanc CEM, adapté aux élèves de 10 à 14 ans, protège les vêtements de votre enfant pendant les activités scolaires et créatives. Fabriqué en tissu résistant et facile d'entretien, il se ferme facilement par des boutons-pression à l'avant. Sa coupe, pensée pour cet âge, offre confort et liberté de mouvement toute la journée. Un tablier pratique, conçu pour durer toute l'année scolaire."
+  },
+  "price_min": 2480.0,
+  "price_max": 2480.0,
+  "ages": [
+   "10 ans",
+   "12 ans",
+   "14 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "RS-071",
+    "motif": null,
+    "price": 2480.0,
+    "ages": [
+     "10 ans",
+     "12 ans",
+     "14 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-rose-cem-10-12-14-ans-ref-rs-071-1.jpg",
+     "tablier-rose-cem-10-12-14-ans-ref-rs-071-2.jpg",
+     "tablier-rose-cem-10-12-14-ans-ref-rs-071-3.jpg",
+     "tablier-rose-cem-10-12-14-ans-ref-rs-071-4.jpg",
+     "tablier-rose-cem-10-12-14-ans-ref-rs-071-5.jpg"
+    ],
+    "shopify_id": 15433297002607
+   }
+  ],
+  "image_count": 5
+ },
+ {
+  "ref": "rs-073",
+  "slug": "tablier-maternelle-rose-salopette-bicolore-rs-073",
+  "category": "tabliers",
+  "level": "prescolaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier maternelle rose salopette bicolore",
+   "en": "School apron preschool two-tone pinafore",
+   "ar": "مئزر مدرسي تحضيري مريلة بلونين"
+  },
+  "description": {
+   "fr": "Ce tablier rose préscolaire, adapté aux enfants de 4 à 6 ans, protège leurs vêtements pendant les activités créatives et scolaires. Réalisé dans un tissu résistant et facile à laver, il se ferme simplement grâce à ses boutons pressions à l'avant. Sa coupe pensée pour les jeunes enfants garantit confort et liberté de mouvement. Un tablier pratique et durable pour accompagner les premières années d'école."
+  },
+  "price_min": 2200.0,
+  "price_max": 2200.0,
+  "ages": [
+   "4 ans",
+   "5 ans",
+   "6 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "RS-073",
+    "motif": null,
+    "price": 2200.0,
+    "ages": [
+     "4 ans",
+     "5 ans",
+     "6 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-rose-prescolaire-ref-rs-073-1.jpg",
+     "tablier-rose-prescolaire-ref-rs-073-2.jpg",
+     "tablier-rose-prescolaire-ref-rs-073-3.jpg",
+     "tablier-rose-prescolaire-ref-rs-073-4.jpg"
+    ],
+    "shopify_id": 15433204465775
+   }
+  ],
+  "image_count": 4
+ },
+ {
+  "ref": "rs-082",
+  "slug": "tablier-maternelle-rose-robe-poche-volantee-rs-082",
+  "category": "tabliers",
+  "level": "prescolaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier maternelle rose robe poche volantée",
+   "en": "School apron preschool ruffled pocket dress",
+   "ar": "مئزر مدرسي تحضيري فستان بجيب مكشكش"
+  },
+  "description": {
+   "fr": "Ce tablier rose préscolaire, adapté aux enfants de 4 à 6 ans, protège leurs vêtements pendant les activités créatives et scolaires. Réalisé dans un tissu résistant et facile à laver, il se ferme simplement grâce à ses boutons pressions à l'avant. Sa coupe pensée pour les jeunes enfants garantit confort et liberté de mouvement. Un tablier pratique et durable pour accompagner les premières années d'école."
+  },
+  "price_min": 2200.0,
+  "price_max": 2200.0,
+  "ages": [
+   "4 ans",
+   "5 ans",
+   "6 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "RS-082",
+    "motif": null,
+    "price": 2200.0,
+    "ages": [
+     "4 ans",
+     "5 ans",
+     "6 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-rose-prescolaire-ref-rs-082-1.jpg",
+     "tablier-rose-prescolaire-ref-rs-082-2.jpg",
+     "tablier-rose-prescolaire-ref-rs-082-3.jpg",
+     "tablier-rose-prescolaire-ref-rs-082-4.jpg",
+     "tablier-rose-prescolaire-ref-rs-082-5.jpg"
+    ],
+    "shopify_id": 15433192374383
+   }
+  ],
+  "image_count": 5
+ },
+ {
+  "ref": "rs-083",
+  "slug": "tablier-primaire-rose-robe-plissee-col-v-rs-083",
+  "category": "tabliers",
+  "level": "primaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier primaire rose robe plissée col V",
+   "en": "School apron primary V-neck pleated dress",
+   "ar": "مئزر مدرسي ابتدائي فستان مطوي بياقة V"
+  },
+  "description": {
+   "fr": "Ce tablier rose pour le primaire protège les vêtements de votre enfant, âgé de 6 à 10 ans, pendant les activités scolaires et créatives. Confectionné dans un tissu résistant et facile à entretenir, il se ferme aisément grâce à ses boutons pressions à l'avant. Sa coupe adaptée aux enfants de cet âge offre confort et liberté de mouvement toute la journée. Un tablier pratique, pensé pour durer toute l'année scolaire."
+  },
+  "price_min": 2400.0,
+  "price_max": 2400.0,
+  "ages": [
+   "6 ans",
+   "8 ans",
+   "10 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "RS-083",
+    "motif": null,
+    "price": 2400.0,
+    "ages": [
+     "6 ans",
+     "8 ans",
+     "10 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-083-1.jpg",
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-083-2.jpg",
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-083-3.jpg",
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-083-4.jpg"
+    ],
+    "shopify_id": 15395229499503
+   }
+  ],
+  "image_count": 4
+ },
+ {
+  "ref": "rs-084",
+  "slug": "tablier-primaire-rose-robe-croisee-rs-084",
+  "category": "tabliers",
+  "level": "primaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier primaire rose robe croisée",
+   "en": "School apron primary wrap dress",
+   "ar": "مئزر مدرسي ابتدائي فستان ملفوف"
+  },
+  "description": {
+   "fr": "Ce tablier rose pour le primaire protège les vêtements de votre enfant, âgé de 6 à 10 ans, pendant les activités scolaires et créatives. Confectionné dans un tissu résistant et facile à entretenir, il se ferme aisément grâce à ses boutons pressions à l'avant. Sa coupe adaptée aux enfants de cet âge offre confort et liberté de mouvement toute la journée. Un tablier pratique, pensé pour durer toute l'année scolaire."
+  },
+  "price_min": 2400.0,
+  "price_max": 2400.0,
+  "ages": [
+   "6 ans",
+   "8 ans",
+   "10 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "RS-084",
+    "motif": null,
+    "price": 2400.0,
+    "ages": [
+     "6 ans",
+     "8 ans",
+     "10 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-084-1.jpg",
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-084-2.jpg",
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-084-3.jpg",
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-084-4.jpg",
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-084-5.jpg"
+    ],
+    "shopify_id": 15395230515311
+   }
+  ],
+  "image_count": 5
+ },
+ {
+  "ref": "rs-085",
+  "slug": "tablier-primaire-rose-robe-plissee-col-rond-rs-085",
+  "category": "tabliers",
+  "level": "primaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier primaire rose robe plissée col rond",
+   "en": "School apron primary round-neck pleated dress",
+   "ar": "مئزر مدرسي ابتدائي فستان مطوي بياقة دائرية"
+  },
+  "description": {
+   "fr": "Ce tablier rose pour le primaire protège les vêtements de votre enfant, âgé de 6 à 10 ans, pendant les activités scolaires et créatives. Confectionné dans un tissu résistant et facile à entretenir, il se ferme aisément grâce à ses boutons pressions à l'avant. Sa coupe adaptée aux enfants de cet âge offre confort et liberté de mouvement toute la journée. Un tablier pratique, pensé pour durer toute l'année scolaire."
+  },
+  "price_min": 2400.0,
+  "price_max": 2400.0,
+  "ages": [
+   "6 ans",
+   "8 ans",
+   "10 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "RS-085",
+    "motif": null,
+    "price": 2400.0,
+    "ages": [
+     "6 ans",
+     "8 ans",
+     "10 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-085-1.jpg",
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-085-2.jpg",
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-085-3.jpg",
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-085-4.jpg"
+    ],
+    "shopify_id": 15395281043567
+   }
+  ],
+  "image_count": 4
+ },
+ {
+  "ref": "rs-088",
+  "slug": "tablier-college-rose-a-capuche-liseree-rs-088",
+  "category": "tabliers",
+  "level": "cem",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier collège rose à capuche liserée",
+   "en": "School apron middle school piped hoodie",
+   "ar": "مئزر مدرسي متوسط بقبعة محاطة"
+  },
+  "description": {
+   "fr": "Ce tablier rose CEM, adapté aux élèves de 10 à 14 ans, protège les vêtements de votre enfant pendant les activités scolaires et créatives. Fabriqué en tissu résistant et facile d'entretien, il se ferme facilement par des boutons-pression à l'avant. Sa coupe, pensée pour cet âge, offre confort et liberté de mouvement toute la journée. Un tablier pratique, conçu pour durer toute l'année scolaire."
+  },
+  "price_min": 2400.0,
+  "price_max": 2400.0,
+  "ages": [
+   "10 ans",
+   "12 ans",
+   "14 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "RS-088",
+    "motif": null,
+    "price": 2400.0,
+    "ages": [
+     "10 ans",
+     "12 ans",
+     "14 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-rose-cem-10-12-14-ans-ref-rs-088-1.jpg",
+     "tablier-rose-cem-10-12-14-ans-ref-rs-088-2.jpg",
+     "tablier-rose-cem-10-12-14-ans-ref-rs-088-3.jpg",
+     "tablier-rose-cem-10-12-14-ans-ref-rs-088-4.jpg",
+     "tablier-rose-cem-10-12-14-ans-ref-rs-088-5.jpg",
+     "tablier-rose-cem-10-12-14-ans-ref-rs-088-6.jpg"
+    ],
+    "shopify_id": 15433275900015
+   }
+  ],
+  "image_count": 6
+ },
+ {
+  "ref": "rs-093",
+  "slug": "tablier-primaire-rose-zippe-lisere-noir-rs-093",
+  "category": "tabliers",
+  "level": "primaire",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier primaire rose zippé liseré noir",
+   "en": "School apron primary black-piped zip",
+   "ar": "مئزر مدرسي ابتدائي بسحاب وحاشية سوداء"
+  },
+  "description": {
+   "fr": "Ce tablier rose pour le primaire protège les vêtements de votre enfant, âgé de 6 à 10 ans, pendant les activités scolaires et créatives. Confectionné dans un tissu résistant et facile à entretenir, il se ferme aisément grâce à ses boutons pressions à l'avant. Sa coupe adaptée aux enfants de cet âge offre confort et liberté de mouvement toute la journée. Un tablier pratique, pensé pour durer toute l'année scolaire."
+  },
+  "price_min": 2400.0,
+  "price_max": 2400.0,
+  "ages": [
+   "6 ans",
+   "8 ans",
+   "10 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "RS-093",
+    "motif": null,
+    "price": 2400.0,
+    "ages": [
+     "6 ans",
+     "8 ans",
+     "10 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-093-1.jpg",
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-093-2.jpg",
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-093-3.jpg",
+     "tablier-rose-primaire-6-8-10-ans-ref-rs-093-4.jpg"
+    ],
+    "shopify_id": 15433218359407
+   }
+  ],
+  "image_count": 4
+ },
+ {
+  "ref": "rs-095",
+  "slug": "tablier-lycee-blanc-lisere-noir-rs-095",
+  "category": "tabliers",
+  "level": "lycee",
+  "orthopedic": false,
+  "name": {
+   "fr": "Tablier lycée blanc liseré noir",
+   "en": "School apron high school black piping",
+   "ar": "مئزر مدرسي ثانوي بحاشية سوداء"
+  },
+  "description": {
+   "fr": "Ce tablier blanc pour fille lycée, adapté aux élèves de 15 à 17 ans, protège les vêtements de votre enfant pendant les activités scolaires et créatives. Fabriqué en tissu résistant et facile d'entretien, il se ferme facilement par des boutons-pression à l'avant. Sa coupe, pensée pour cet âge, offre confort et liberté de mouvement toute la journée. Un tablier pratique, conçu pour durer toute l'année scolaire."
+  },
+  "price_min": 2690.0,
+  "price_max": 2690.0,
+  "ages": [
+   "15 ans",
+   "16 ans",
+   "17 ans"
+  ],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "RS-095",
+    "motif": null,
+    "price": 2690.0,
+    "ages": [
+     "15 ans",
+     "16 ans",
+     "17 ans"
+    ],
+    "colors": [],
+    "images": [
+     "tablier-blanc-lycee-10-12-14-ans-ref-rs-095-1.jpg",
+     "tablier-blanc-lycee-10-12-14-ans-ref-rs-095-2.jpg",
+     "tablier-blanc-lycee-10-12-14-ans-ref-rs-095-3.jpg",
+     "tablier-blanc-lycee-10-12-14-ans-ref-rs-095-4.jpg"
+    ],
+    "shopify_id": 15433356673135
+   }
+  ],
+  "image_count": 4
+ },
+ {
+  "ref": "vs-3511",
+  "slug": "trousse-filet-vs-3511",
+  "category": "trousses",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Trousse filet",
+   "en": "Pencil case mesh",
+   "ar": "مقلمة شبكية"
+  },
+  "description": {
+   "fr": "Cette trousse VERTEX est idéale pour ranger stylos, crayons et petites fournitures scolaires. Sa matière résistante à l'usure supporte bien l'usage quotidien et se nettoie facilement. Sa fermeture éclair sécurisée garde tout le contenu bien en place dans le cartable. Un indispensable pratique et durable pour la trousse de l'écolier."
+  },
+  "price_min": 1050.0,
+  "price_max": 1050.0,
+  "ages": [],
+  "colors": [
+   "gris",
+   "bleu nuit",
+   "bleu ciel",
+   "rose"
+  ],
+  "variants": [
+   {
+    "sku": "VS-3511",
+    "motif": null,
+    "price": 1050.0,
+    "ages": [],
+    "colors": [
+     "gris",
+     "bleu nuit",
+     "bleu ciel",
+     "rose"
+    ],
+    "images": [
+     "trousse-vertex-vs-3511-1.jpg",
+     "trousse-vertex-vs-3511-2.jpg",
+     "trousse-vertex-vs-3511-3.jpg",
+     "trousse-vertex-vs-3511-4.jpg",
+     "trousse-vertex-vs-3511-5.jpg",
+     "trousse-vertex-vs-3511-6.jpg",
+     "trousse-vertex-vs-3511-7.jpg",
+     "trousse-vertex-vs-3511-8.jpg",
+     "trousse-vertex-vs-3511-9.jpg",
+     "trousse-vertex-vs-3511-10.jpg",
+     "trousse-vertex-vs-3511-11.jpg",
+     "trousse-vertex-vs-3511-12.jpg",
+     "trousse-vertex-vs-3511-13.jpg"
+    ],
+    "shopify_id": 15428823744623
+   }
+  ],
+  "image_count": 13
+ },
+ {
+  "ref": "vs-3718",
+  "slug": "trousse-double-rabat-vs-3718",
+  "category": "trousses",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Trousse double rabat",
+   "en": "Pencil case double flap",
+   "ar": "مقلمة بغطاءين"
+  },
+  "description": {
+   "fr": "Cette trousse VERTEX en toile oxford est idéale pour ranger stylos, crayons et petites fournitures scolaires. Sa matière résistante à l'usure supporte bien l'usage quotidien et se nettoie facilement. Sa fermeture éclair sécurisée garde tout le contenu bien en place dans le cartable. Un indispensable pratique et durable pour la trousse de l'écolier."
+  },
+  "price_min": 1200.0,
+  "price_max": 1200.0,
+  "ages": [],
+  "colors": [
+   "noir",
+   "rose",
+   "bleu nuit",
+   "gris"
+  ],
+  "variants": [
+   {
+    "sku": "VS-3718",
+    "motif": null,
+    "price": 1200.0,
+    "ages": [],
+    "colors": [
+     "noir",
+     "rose",
+     "bleu nuit",
+     "gris"
+    ],
+    "images": [
+     "trousse-vertex-oxford-vs-3718-1.jpg",
+     "trousse-vertex-oxford-vs-3718-2.jpg",
+     "trousse-vertex-oxford-vs-3718-3.jpg",
+     "trousse-vertex-oxford-vs-3718-4.jpg",
+     "trousse-vertex-oxford-vs-3718-5.jpg"
+    ],
+    "shopify_id": 15428832264303
+   }
+  ],
+  "image_count": 5
+ },
+ {
+  "ref": "vs-3719",
+  "slug": "trousse-matelassee-vs-3719",
+  "category": "trousses",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Trousse matelassée",
+   "en": "Pencil case quilted",
+   "ar": "مقلمة مبطنة"
+  },
+  "description": {
+   "fr": "Cette trousse VERTEX en toile oxford est idéale pour ranger stylos, crayons et petites fournitures scolaires. Sa matière résistante à l'usure supporte bien l'usage quotidien et se nettoie facilement. Sa fermeture éclair sécurisée garde tout le contenu bien en place dans le cartable. Un indispensable pratique et durable pour la trousse de l'écolier."
+  },
+  "price_min": 1130.0,
+  "price_max": 1130.0,
+  "ages": [],
+  "colors": [
+   "bleu ciel",
+   "mauve",
+   "rose",
+   "bleu nuit"
+  ],
+  "variants": [
+   {
+    "sku": "VS-3719",
+    "motif": null,
+    "price": 1130.0,
+    "ages": [],
+    "colors": [
+     "bleu ciel",
+     "mauve",
+     "rose",
+     "bleu nuit"
+    ],
+    "images": [
+     "trousse-vertex-oxford-vs-3719-1.jpg",
+     "trousse-vertex-oxford-vs-3719-2.jpg",
+     "trousse-vertex-oxford-vs-3719-3.jpg",
+     "trousse-vertex-oxford-vs-3719-4.jpg",
+     "trousse-vertex-oxford-vs-3719-5.jpg"
+    ],
+    "shopify_id": 15428838817903
+   }
+  ],
+  "image_count": 5
+ },
+ {
+  "ref": "vs-3720",
+  "slug": "trousse-nylon-vs-3720",
+  "category": "trousses",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Trousse nylon",
+   "en": "Pencil case nylon",
+   "ar": "مقلمة نايلون"
+  },
+  "description": {
+   "fr": "Cette trousse VERTEX en nylon résistant est idéale pour ranger stylos, crayons et petites fournitures scolaires. Sa matière légère et solide supporte bien l'usage quotidien et se nettoie facilement. Sa fermeture éclair sécurisée garde tout le contenu bien en place dans le cartable. Un indispensable pratique et durable pour la trousse de l'écolier."
+  },
+  "price_min": 870.0,
+  "price_max": 870.0,
+  "ages": [],
+  "colors": [
+   "noir",
+   "bleu nuit",
+   "gris",
+   "vert"
+  ],
+  "variants": [
+   {
+    "sku": "VS-3720",
+    "motif": null,
+    "price": 870.0,
+    "ages": [],
+    "colors": [
+     "noir",
+     "bleu nuit",
+     "gris",
+     "vert"
+    ],
+    "images": [
+     "trousse-vertex-nylon-vs-3720-1.jpg",
+     "trousse-vertex-nylon-vs-3720-2.jpg",
+     "trousse-vertex-nylon-vs-3720-3.jpg",
+     "trousse-vertex-nylon-vs-3720-4.jpg",
+     "trousse-vertex-nylon-vs-3720-5.jpg"
+    ],
+    "shopify_id": 15428845043823
+   }
+  ],
+  "image_count": 5
+ },
+ {
+  "ref": "vs-3721",
+  "slug": "trousse-compartimentee-vs-3721",
+  "category": "trousses",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Trousse compartimentée",
+   "en": "Pencil case multi-compartment",
+   "ar": "مقلمة متعددة الجيوب"
+  },
+  "description": {
+   "fr": "Cette trousse VERTEX en toile oxford est idéale pour ranger stylos, crayons et petites fournitures scolaires. Sa matière résistante à l'usure supporte bien l'usage quotidien et se nettoie facilement. Sa fermeture éclair sécurisée garde tout le contenu bien en place dans le cartable. Un indispensable pratique et durable pour la trousse de l'écolier."
+  },
+  "price_min": 1350.0,
+  "price_max": 1350.0,
+  "ages": [],
+  "colors": [
+   "marron",
+   "rose",
+   "mauve",
+   "bleu nuit"
+  ],
+  "variants": [
+   {
+    "sku": "VS-3721",
+    "motif": null,
+    "price": 1350.0,
+    "ages": [],
+    "colors": [
+     "marron",
+     "rose",
+     "mauve",
+     "bleu nuit"
+    ],
+    "images": [
+     "trousse-vertex-oxford-vs-3721-1.jpg",
+     "trousse-vertex-oxford-vs-3721-2.jpg",
+     "trousse-vertex-oxford-vs-3721-3.jpg",
+     "trousse-vertex-oxford-vs-3721-4.jpg",
+     "trousse-vertex-oxford-vs-3721-5.jpg"
+    ],
+    "shopify_id": 15428850712687
+   }
+  ],
+  "image_count": 5
+ },
+ {
+  "ref": "vs-3722",
+  "slug": "trousse-double-zip-vs-3722",
+  "category": "trousses",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Trousse double zip",
+   "en": "Pencil case double zip",
+   "ar": "مقلمة بسحابين"
+  },
+  "description": {
+   "fr": "Cette trousse VERTEX en tissu carré est idéale pour ranger stylos, crayons et petites fournitures scolaires. Sa matière résistante à l'usure supporte bien l'utilisation quotidienne et se nettoie facilement. Sa fermeture éclair sécurisée garde tout bien rangé à l'intérieur du cartable. Un indispensable pratique et durable pour la trousse de chaque élève."
+  },
+  "price_min": 1280.0,
+  "price_max": 1280.0,
+  "ages": [],
+  "colors": [
+   "gris",
+   "vert",
+   "rose",
+   "bleu ciel"
+  ],
+  "variants": [
+   {
+    "sku": "VS-3722",
+    "motif": null,
+    "price": 1280.0,
+    "ages": [],
+    "colors": [
+     "gris",
+     "vert",
+     "rose",
+     "bleu ciel"
+    ],
+    "images": [
+     "trousse-vertex-carre-vs-3722-1.jpg",
+     "trousse-vertex-carre-vs-3722-2.jpg",
+     "trousse-vertex-carre-vs-3722-3.jpg",
+     "trousse-vertex-carre-vs-3722-4.jpg",
+     "trousse-vertex-carre-vs-3722-5.jpg",
+     "trousse-vertex-carre-vs-3722-6.jpg",
+     "trousse-vertex-carre-vs-3722-7.jpg"
+    ],
+    "shopify_id": 15433897443439
+   }
+  ],
+  "image_count": 7
+ },
+ {
+  "ref": "vs-3728",
+  "slug": "trousse-oxford-chevron-vs-3728",
+  "category": "trousses",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Trousse Oxford chevron",
+   "en": "Pencil case Oxford chevron",
+   "ar": "مقلمة أوكسفورد"
+  },
+  "description": {
+   "fr": "Cette trousse VERTEX en tissu oxford est idéale pour ranger stylos, crayons et petites fournitures scolaires. Sa matière résistante à l'usure supporte bien l'utilisation quotidienne et se nettoie facilement. Sa fermeture éclair sécurisée garde tout bien rangé à l'intérieur du cartable. Un indispensable pratique et durable pour la trousse de chaque élève."
+  },
+  "price_min": 720.0,
+  "price_max": 720.0,
+  "ages": [],
+  "colors": [],
+  "variants": [
+   {
+    "sku": "VS-3728",
+    "motif": null,
+    "price": 720.0,
+    "ages": [],
+    "colors": [],
+    "images": [
+     "trousse-vertex-oxford-vs-3728-1.jpg",
+     "trousse-vertex-oxford-vs-3728-2.jpg",
+     "trousse-vertex-oxford-vs-3728-3.jpg",
+     "trousse-vertex-oxford-vs-3728-4.jpg",
+     "trousse-vertex-oxford-vs-3728-5.jpg",
+     "trousse-vertex-oxford-vs-3728-6.jpg",
+     "trousse-vertex-oxford-vs-3728-7.jpg",
+     "trousse-vertex-oxford-vs-3728-8.jpg",
+     "trousse-vertex-oxford-vs-3728-9.jpg",
+     "trousse-vertex-oxford-vs-3728-10.jpg",
+     "trousse-vertex-oxford-vs-3728-11.jpg",
+     "trousse-vertex-oxford-vs-3728-12.jpg",
+     "trousse-vertex-oxford-vs-3728-13.jpg",
+     "trousse-vertex-oxford-vs-3728-14.jpg"
+    ],
+    "shopify_id": 15433891807343
+   }
+  ],
+  "image_count": 14
+ },
+ {
+  "ref": "vs-3729",
+  "slug": "trousse-rayee-vs-3729",
+  "category": "trousses",
+  "level": null,
+  "orthopedic": false,
+  "name": {
+   "fr": "Trousse rayée",
+   "en": "Pencil case striped",
+   "ar": "مقلمة مخططة"
+  },
+  "description": {
+   "fr": "Cette trousse VERTEX en tissu carré est idéale pour ranger stylos, crayons et petites fournitures scolaires. Sa matière résistante à l'usure supporte bien l'utilisation quotidienne et se nettoie facilement. Sa fermeture éclair sécurisée garde tout bien rangé à l'intérieur du cartable. Un indispensable pratique et durable pour la trousse de chaque élève."
+  },
+  "price_min": 720.0,
+  "price_max": 720.0,
+  "ages": [],
+  "colors": [
+   "noir",
+   "rose"
+  ],
+  "variants": [
+   {
+    "sku": "VS-3729",
+    "motif": null,
+    "price": 720.0,
+    "ages": [],
+    "colors": [
+     "noir",
+     "rose"
+    ],
+    "images": [
+     "trousse-vertex-carre-vs-3729-1.jpg",
+     "trousse-vertex-carre-vs-3729-2.jpg",
+     "trousse-vertex-carre-vs-3729-3.jpg",
+     "trousse-vertex-carre-vs-3729-4.jpg",
+     "trousse-vertex-carre-vs-3729-5.jpg",
+     "trousse-vertex-carre-vs-3729-6.jpg",
+     "trousse-vertex-carre-vs-3729-7.jpg"
+    ],
+    "shopify_id": 15433903341679
+   }
+  ],
+  "image_count": 7
+ }
+]
