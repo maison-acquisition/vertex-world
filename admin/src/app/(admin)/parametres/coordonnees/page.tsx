@@ -8,7 +8,7 @@ export const metadata = { title: "Coordonnées et réseaux" };
 
 export default async function Page() {
   await requireUser("parametres");
-  const sets = await q<{ key: string; value: unknown }>("SELECT key, value FROM settings WHERE key IN ('coordonnees', 'reseaux')");
+  const sets = await q<{ key: string; value: unknown }>("SELECT `key`, value FROM settings WHERE `key` IN ('coordonnees', 'reseaux')");
   const get = (k: string) => sets.find((s) => s.key === k)?.value;
   const coord = (get("coordonnees") ?? {}) as Partial<Coordonnees>;
   const contact: Coordonnees = {

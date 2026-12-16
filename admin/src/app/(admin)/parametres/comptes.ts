@@ -42,7 +42,7 @@ export async function updateUser(id: number, patch: { role?: string; active?: bo
   if (patch.active !== undefined) {
     // Il doit toujours rester au moins un gérant actif.
     if (!patch.active) {
-      const left = await one<{ n: number }>("SELECT count(*)::int n FROM users WHERE role = 'gerant' AND active AND id <> $1", [id]);
+      const left = await one<{ n: number }>("SELECT count(*) n FROM users WHERE role = 'gerant' AND active AND id <> $1", [id]);
       const target = await one<{ role: string }>("SELECT role FROM users WHERE id = $1", [id]);
       if (target?.role === "gerant" && !left?.n) return { error: "Il doit rester au moins un gérant actif." };
     }
@@ -64,7 +64,7 @@ export async function deleteUser(id: number): Promise<R> {
   if (id === me.id) return { error: "Vous ne pouvez pas supprimer votre propre compte." };
   const target = await one<{ role: string; active: boolean }>("SELECT role, active FROM users WHERE id = $1", [id]);
   if (target?.role === "gerant" && target.active) {
-    const left = await one<{ n: number }>("SELECT count(*)::int n FROM users WHERE role = 'gerant' AND active AND id <> $1", [id]);
+    const left = await one<{ n: number }>("SELECT count(*) n FROM users WHERE role = 'gerant' AND active AND id <> $1", [id]);
     if (!left?.n) return { error: "Il doit rester au moins un gérant actif." };
   }
   await q("DELETE FROM users WHERE id = $1", [id]);

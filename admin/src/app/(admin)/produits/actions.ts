@@ -2,7 +2,7 @@
 import { revalidatePath } from "next/cache";
 import { requireUser } from "@/lib/auth";
 import { LEVELS } from "@/lib/catalog";
-import { one, q, tx } from "@/lib/db";
+import { inList, isDuplicate, one, q, tx } from "@/lib/db";
 import { emit } from "@/lib/webhooks";
 import { merge, type TText } from "@/lib/text";
 
@@ -64,19 +64,21 @@ export async function saveProduct(input: ProductInput): Promise<{ id?: number; e
       const description = merge(prev?.description ?? null, { ...input.description, fr: input.description.fr ?? "" });
       if (pid) {
         await c.query(
-          `UPDATE products SET ref=$2, category=$3, level=$4, orthopedic=$5, hidden=$6, name=$7, description=$8, updated_at=now() WHERE id=$1`,
+          `UPDATE products SET ref=$2, category=$3, level=$4, orthopedic=$5, hidden=$6, name=$7, description=$8, updated_at=now(3) WHERE id=$1`,
           [pid, ref, input.category, input.level, input.orthopedic, input.hidden, name, description],
         );
       } else {
         let slug = slugify(`${input.name.fr} ${ref}`);
         if ((await c.query("SELECT 1 FROM products WHERE slug = $1", [slug])).rowCount) slug += "-" + Date.now().toString(36);
+        // MariaDB refuse de lire la table qu'on remplit dans le même INSERT : rang calculé avant.
+        const last = (await c.query<{ n: number }>("SELECT coalesce(max(position), 0) AS n FROM products")).rows[0].n;
         pid = (
-          await c.query<{ id: number }>(
+          await c.query(
             `INSERT INTO products (ref, slug, category, level, orthopedic, hidden, name, description, position)
-             VALUES ($1,$2,$3,$4,$5,$6,$7,$8, (SELECT coalesce(max(position), 0) + 1 FROM products)) RETURNING id`,
-            [ref, slug, input.category, input.level, input.orthopedic, input.hidden, name, description],
+             VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9)`,
+            [ref, slug, input.category, input.level, input.orthopedic, input.hidden, name, description, last + 1],
           )
-        ).rows[0].id;
+        ).insertId;
       }
 
       const existing = (await c.query<{ id: number; motif: TText }>("SELECT id, motif FROM variants WHERE product_id = $1", [pid])).rows;
@@ -92,22 +94,22 @@ export async function saveProduct(input: ProductInput): Promise<{ id?: number; e
           // Stock non retouché : on garde le stock réel (des ventes ont pu passer) et on ajoute l'arrivage.
           await c.query(
             `UPDATE variants SET sku=$2, motif=$3, price_dzd=$4,
-               stock = CASE WHEN $5::int IS NULL THEN NULL
-                            WHEN $9::int IS NOT DISTINCT FROM $10::int AND stock IS NOT NULL THEN greatest(0, stock + $11::int)
-                            ELSE $5::int END,
+               stock = CASE WHEN $5 IS NULL THEN NULL
+                            WHEN $9 <=> $10 AND stock IS NOT NULL THEN greatest(0, stock + $11)
+                            ELSE $5 END,
                out_of_stock=$6, images=$7, position=$8 WHERE id=$1`,
             [old.id, ...vals, v.stock, v.stock_base ?? null, add],
           );
         } else {
-          const r = await c.query<{ id: number }>(
-            "INSERT INTO variants (product_id, sku, motif, price_dzd, stock, out_of_stock, images, position) VALUES ($1,$2,$3,$4,$5,$6,$7,$8) RETURNING id",
+          const r = await c.query(
+            "INSERT INTO variants (product_id, sku, motif, price_dzd, stock, out_of_stock, images, position) VALUES ($1,$2,$3,$4,$5,$6,$7,$8)",
             [pid, ...vals],
           );
-          keep.add(r.rows[0].id);
+          keep.add(r.insertId);
         }
       }
       const gone = existing.filter((e) => !keep.has(e.id)).map((e) => e.id);
-      if (gone.length) await c.query("DELETE FROM variants WHERE id = ANY($1)", [gone]);
+      if (gone.length) await c.query(`DELETE FROM variants WHERE id IN ${inList(gone.length)}`, gone);
       return pid!;
     });
     revalidatePath("/produits");
@@ -115,7 +117,7 @@ export async function saveProduct(input: ProductInput): Promise<{ id?: number; e
     await emit("stock.modifie", { produit_id: id, variantes });
     return { id, stocks: Object.fromEntries(variantes.map((v) => [v.sku, v.stock])) };
   } catch (e) {
-    const msg = (e as { code?: string; message: string }).code === "23505" ? "Cette référence existe déjà sur un autre produit." : (e as Error).message;
+    const msg = isDuplicate(e) ? "Cette référence existe déjà sur un autre produit." : (e as Error).message;
     return { error: msg };
   }
 }

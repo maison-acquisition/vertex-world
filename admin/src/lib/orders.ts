@@ -1,6 +1,5 @@
 import "server-only";
-import type pg from "pg";
-import { tx } from "./db";
+import { tx, type Conn } from "./db";
 import { computeShipping, shippingConfig } from "./shipping";
 import { emit } from "./webhooks";
 
@@ -29,10 +28,10 @@ export type OrderInput = {
 };
 
 /** « 261211-004 » : la date et le rang du jour, lisible au téléphone. */
-async function nextNumber(c: pg.PoolClient) {
+async function nextNumber(c: Conn) {
   const d = new Date();
   const day = `${String(d.getFullYear()).slice(2)}${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}`;
-  const r = await c.query<{ n: number }>("SELECT count(*)::int AS n FROM orders WHERE number LIKE $1", [`${day}-%`]);
+  const r = await c.query<{ n: number }>("SELECT count(*) AS n FROM orders WHERE number LIKE $1", [`${day}-%`]);
   return `${day}-${String(r.rows[0].n + 1).padStart(3, "0")}`;
 }
 
@@ -67,12 +66,13 @@ async function placeOrder(input: OrderInput) {
       const qty = Math.max(0, Math.min(50, Math.round(Number(l.qty) || 0)));
       if (!qty) continue;
       const r = await c.query<{ pid: number; vid: number; name: string; motif: string; price: number; stock: number | null; out: boolean; sku: string; variants: number }>(
-        `SELECT p.id AS pid, v.id AS vid, p.name->>'fr' AS name, v.motif->>'fr' AS motif, v.price_dzd AS price,
-                v.stock, v.out_of_stock AS out, v.sku,
-                (SELECT count(*)::int FROM variants x WHERE x.product_id = p.id) AS variants
+        `SELECT p.id AS pid, v.id AS vid, JSON_UNQUOTE(JSON_EXTRACT(p.name, '$.fr')) AS name,
+                JSON_UNQUOTE(JSON_EXTRACT(v.motif, '$.fr')) AS motif, v.price_dzd AS price,
+                v.stock, v.out_of_stock AS \`out\`, v.sku,
+                (SELECT count(*) FROM variants x WHERE x.product_id = p.id) AS variants
          FROM products p JOIN variants v ON v.product_id = p.id
          WHERE lower(p.ref) = lower($1) AND upper(v.sku) = upper($2) AND NOT p.hidden
-         FOR UPDATE OF v`,
+         FOR UPDATE`,
         [l.ref, l.sku],
       );
       const v = r.rows[0];
@@ -93,7 +93,7 @@ async function placeOrder(input: OrderInput) {
       const p = (
         await c.query<{ id: number; code: string; kind: string; amount: number }>(
           `SELECT id, code, kind, amount FROM promos WHERE upper(code) = upper($1) AND active
-           AND (starts_at IS NULL OR starts_at <= now()) AND (ends_at IS NULL OR ends_at > now())`,
+           AND (starts_at IS NULL OR starts_at <= now(3)) AND (ends_at IS NULL OR ends_at > now(3))`,
           [input.promo.trim()],
         )
       ).rows[0];
@@ -106,15 +106,17 @@ async function placeOrder(input: OrderInput) {
     const ship = computeShipping(await shippingConfig(), subtotal - discount, input.wilaya, input.delivery);
     const shipping = ship.price;
     const number = await nextNumber(c);
-    const o = (
-      await c.query<{ id: number }>(
+    const o = {
+      id: (
+        await c.query(
         `INSERT INTO orders (number, customer_id, name, phone, email, wilaya, commune, delivery, address, note,
                              subtotal_dzd, discount_dzd, shipping_dzd, total_dzd, promo_code, distance_km)
-         VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16) RETURNING id`,
+         VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16)`,
         [number, input.customerId, input.name, input.phone, input.email, input.wilaya, input.commune, input.delivery,
          input.address, input.note || null, subtotal, discount, shipping, subtotal - discount + shipping, promoCode, ship.km],
-      )
-    ).rows[0];
+        )
+      ).insertId,
+    };
     for (const i of items)
       await c.query(
         "INSERT INTO order_items (order_id, product_id, variant_id, label, sku, qty, unit_dzd) VALUES ($1,$2,$3,$4,$5,$6,$7)",
@@ -137,8 +139,8 @@ async function applyStatus(id: number, status: OrderStatus, courierId?: number |
     if (o.status === status) return null;
     if (status === "annulee" && o.status !== "annulee")
       await c.query(
-        `UPDATE variants v SET stock = v.stock + i.qty FROM order_items i
-         WHERE i.order_id = $1 AND i.variant_id = v.id AND v.stock IS NOT NULL`,
+        `UPDATE variants v JOIN order_items i ON i.variant_id = v.id SET v.stock = v.stock + i.qty
+         WHERE i.order_id = $1 AND v.stock IS NOT NULL`,
         [id],
       );
     if (o.status === "annulee" && status !== "annulee") {
@@ -152,16 +154,16 @@ async function applyStatus(id: number, status: OrderStatus, courierId?: number |
       ).rows;
       if (manque.length) throw new OrderError(`Stock insuffisant pour rétablir : ${manque.map((m) => m.label).join(", ")}.`);
       await c.query(
-        `UPDATE variants v SET stock = greatest(0, v.stock - i.qty) FROM order_items i
-         WHERE i.order_id = $1 AND i.variant_id = v.id AND v.stock IS NOT NULL`,
+        `UPDATE variants v JOIN order_items i ON i.variant_id = v.id SET v.stock = greatest(0, v.stock - i.qty)
+         WHERE i.order_id = $1 AND v.stock IS NOT NULL`,
         [id],
       );
     }
     // Le compteur d'utilisations d'un code promo suit les commandes non annulées.
     if (status === "annulee" || o.status === "annulee")
-      await c.query("UPDATE promos SET uses = greatest(0, uses + $2) FROM orders o WHERE o.id = $1 AND upper(promos.code) = upper(o.promo_code)", [id, status === "annulee" ? -1 : 1]);
+      await c.query("UPDATE promos JOIN orders o ON upper(promos.code) = upper(o.promo_code) SET promos.uses = greatest(0, promos.uses + $2) WHERE o.id = $1", [id, status === "annulee" ? -1 : 1]);
     await c.query(
-      "UPDATE orders SET status = $2, courier_id = coalesce($3, courier_id), updated_at = now() WHERE id = $1",
+      "UPDATE orders SET status = $2, courier_id = coalesce($3, courier_id), updated_at = now(3) WHERE id = $1",
       [id, status, courierId ?? null],
     );
     return { numero: o.number, ancien_statut: o.status, statut: status };

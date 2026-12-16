@@ -12,13 +12,14 @@ Trois applications qui fonctionnent ensemble :
 
 - **Langage : TypeScript / JavaScript**, avec le framework **Next.js 16** (React 19).
   Il n'y a **pas de PHP** : les trois sites tournent avec **Node.js**.
-- **Base de données : PostgreSQL** (15 ou plus), dans un schéma `vertex`.
+- **Base de données : MariaDB** (10.6 ou plus, testé en 10.11), dans une base `vertex`
+  à part, avec son propre utilisateur. Elle est indépendante des autres bases du serveur.
   Seule l'administration s'y connecte.
 
 ## Prérequis du serveur
 
 - Node.js 20 ou plus (testé en 24) et npm
-- PostgreSQL 15 ou plus
+- MariaDB 10.6 ou plus
 - Un serveur web en frontal (nginx conseillé) pour le HTTPS et les noms de domaine
 - Un gestionnaire de processus pour garder les sites allumés (pm2 ou systemd)
 
@@ -34,15 +35,24 @@ npm run build
 npm run start -- -p 3200     # 3101 pour la vitrine, 3102 pour la boutique
 ```
 
-Base de données, une seule fois, depuis `admin/` :
+Base de données, une seule fois. Créer la base et son utilisateur (avec un compte
+administrateur MariaDB) :
+
+```sql
+CREATE DATABASE vertex CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE USER 'vertex'@'localhost' IDENTIFIED BY 'MOT_DE_PASSE';
+GRANT ALL PRIVILEGES ON vertex.* TO 'vertex'@'localhost';
+```
+
+Puis, depuis `admin/` :
 
 ```bash
-npm run db:schema                                          # crée le schéma `vertex` et ses tables
+npm run db:schema                                          # crée les tables de la base `vertex`
 node scripts/admin-user.mjs <email> <mot-de-passe> "<Nom>" gerant   # premier compte gérant
 ```
 
 Le contenu actuel (catalogue, textes, photos) est fourni à part, sous forme d'une
-sauvegarde de la base à importer avec `psql`.
+sauvegarde de la base à importer avec `mariadb vertex < sauvegarde.sql`.
 
 ## Photos ajoutées depuis l'admin
 

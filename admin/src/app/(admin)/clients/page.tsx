@@ -9,8 +9,8 @@ export default async function Page() {
   await requireUser("clients");
   const rows = await q<{ id: number; name: string; email: string; phone: string | null; verified: boolean; created_at: string; n: number; total: number; last: string | null }>(
     `SELECT c.id, c.name, c.email, c.phone, c.verified, c.created_at,
-            count(o.id) FILTER (WHERE o.status <> 'annulee')::int AS n,
-            coalesce(sum(o.total_dzd) FILTER (WHERE o.status = 'livree'), 0)::int AS total,
+            count(CASE WHEN o.status <> 'annulee' THEN o.id END) AS n,
+            coalesce(sum(CASE WHEN o.status = 'livree' THEN o.total_dzd END), 0) AS total,
             max(o.created_at) AS last
      FROM customers c LEFT JOIN orders o ON o.customer_id = c.id
      GROUP BY c.id ORDER BY coalesce(max(o.created_at), c.created_at) DESC`,

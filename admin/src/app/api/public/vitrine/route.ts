@@ -11,9 +11,9 @@ export async function GET(req: Request) {
   const abs = (u: string) => (u.startsWith("/uploads/") ? origin + u : u);
   await applyDue(); // les publications dont la minute d'attente est passée
   const [rows, settings] = await Promise.all([
-    q<{ key: string; kind: string; value: TText }>("SELECT key, kind, value FROM content WHERE site = 'vitrine'"),
+    q<{ key: string; kind: string; value: TText }>("SELECT `key`, kind, value FROM content WHERE site = 'vitrine'"),
     // Seuls les réglages publics sortent (jamais les réglages internes).
-    q<{ key: string; value: unknown }>("SELECT key, value FROM settings WHERE key IN ('coordonnees', 'reseaux')"),
+    q<{ key: string; value: unknown }>("SELECT `key`, value FROM settings WHERE `key` IN ('coordonnees', 'reseaux')"),
   ]);
   const texts: Record<string, TText> = {};
   const media: Record<string, string> = {};

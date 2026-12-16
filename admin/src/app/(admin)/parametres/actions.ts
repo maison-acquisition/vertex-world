@@ -25,7 +25,7 @@ export async function saveShipping(cfg: ShippingConfig) {
       .slice(0, 20),
   };
   await q(
-    "INSERT INTO settings (key, value, updated_at) VALUES ('livraison', $1, now()) ON CONFLICT (key) DO UPDATE SET value = $1, updated_at = now()",
+    "INSERT INTO settings (`key`, value, updated_at) VALUES ('livraison', $1, now(3)) ON DUPLICATE KEY UPDATE value = VALUES(value), updated_at = VALUES(updated_at)",
     [JSON.stringify(clean)],
   );
   revalidatePath("/livraisons");
@@ -41,7 +41,7 @@ export async function newApiKey(name: string, canWrite: boolean) {
 
 export async function revokeApiKey(id: number) {
   await requireUser("parametres");
-  await q("UPDATE api_keys SET revoked_at = now() WHERE id = $1 AND revoked_at IS NULL", [id]);
+  await q("UPDATE api_keys SET revoked_at = now(3) WHERE id = $1 AND revoked_at IS NULL", [id]);
   revalidatePath("/parametres", "layout");
 }
 
@@ -101,7 +101,7 @@ export async function saveCoordonnees(c: Coordonnees, reseaux: Reseau[]) {
     .filter((r) => r.name && /^https?:\/\//.test(r.url));
   for (const [key, value] of [["coordonnees", clean], ["reseaux", nets]] as const)
     await q(
-      "INSERT INTO settings (key, value, updated_at) VALUES ($1, $2, now()) ON CONFLICT (key) DO UPDATE SET value = $2, updated_at = now()",
+      "INSERT INTO settings (`key`, value, updated_at) VALUES ($1, $2, now(3)) ON DUPLICATE KEY UPDATE value = VALUES(value), updated_at = VALUES(updated_at)",
       [key, JSON.stringify(value)],
     );
   revalidatePath("/parametres", "layout");

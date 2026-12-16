@@ -1,5 +1,5 @@
 import "server-only";
-import { one, q } from "./db";
+import { inList, one, q } from "./db";
 import type { TText } from "./text";
 
 export type Variant = {
@@ -29,16 +29,31 @@ export type Product = {
   variants: Variant[];
 };
 
-const SELECT = `SELECT p.*, coalesce(
-  (SELECT json_agg(v ORDER BY v.position, v.id) FROM variants v WHERE v.product_id = p.id), '[]') AS variants
-  FROM products p`;
+/** Les variantes de ces produits, rangées sous chacun (remplace json_agg de PostgreSQL). */
+export async function withVariants<P extends { id: number }>(products: P[]): Promise<(P & { variants: Variant[] })[]> {
+  const ids = products.map((p) => p.id);
+  const rows = ids.length
+    ? await q<Variant & { product_id: number }>(
+        `SELECT * FROM variants WHERE product_id IN ${inList(ids.length)} ORDER BY position, id`,
+        ids,
+      )
+    : [];
+  const by = new Map<number, Variant[]>();
+  for (const v of rows) {
+    const list = by.get(v.product_id) ?? [];
+    list.push(v);
+    by.set(v.product_id, list);
+  }
+  return products.map((p) => ({ ...p, variants: by.get(p.id) ?? [] }));
+}
 
 export async function listProducts() {
-  return q<Product>(`${SELECT} ORDER BY p.position, p.id`);
+  return withVariants(await q<Omit<Product, "variants">>("SELECT * FROM products ORDER BY position, id")) as Promise<Product[]>;
 }
 
 export async function getProduct(id: number) {
-  return one<Product>(`${SELECT} WHERE p.id = $1`, [id]);
+  const p = await one<Omit<Product, "variants">>("SELECT * FROM products WHERE id = $1", [id]);
+  return p ? ((await withVariants([p]))[0] as Product) : null;
 }
 
 /** Une variante est en rupture si on la déclare telle, ou si son stock suivi est à zéro. */

@@ -8,7 +8,8 @@
  */
 import { createHash, randomBytes, randomInt } from "node:crypto";
 import { checkPassword, hashPassword } from "@/lib/auth";
-import { one, q } from "@/lib/db";
+import { isDuplicate, one, q } from "@/lib/db";
+import { withItems } from "@/lib/order-queries";
 import { sendMail } from "@/lib/mail";
 import { createOrder } from "@/lib/orders";
 import { computeShipping, shippingConfig } from "@/lib/shipping";
@@ -44,15 +45,15 @@ async function current(req: Request): Promise<Customer | null> {
   if (!m) return null;
   return one<Customer>(
     `SELECT c.id, c.email, c.name, c.phone, c.verified FROM customer_sessions s JOIN customers c ON c.id = s.customer_id
-     WHERE s.token_hash = $1 AND s.expires_at > now()`,
+     WHERE s.token_hash = $1 AND s.expires_at > now(3)`,
     [sha(decodeURIComponent(m[1]))],
   );
 }
 
 async function openSession(customerId: number) {
   const token = randomBytes(32).toString("base64url");
-  await q("INSERT INTO customer_sessions (token_hash, customer_id, expires_at) VALUES ($1, $2, now() + $3::interval)", [
-    sha(token), customerId, `${DAYS} days`,
+  await q("INSERT INTO customer_sessions (token_hash, customer_id, expires_at) VALUES ($1, $2, now(3) + INTERVAL $3 DAY)", [
+    sha(token), customerId, DAYS,
   ]);
   return token;
 }
@@ -75,7 +76,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ path: st
     const p = code
       ? await one<{ code: string; kind: string; amount: number }>(
           `SELECT code, kind, amount FROM promos WHERE upper(code) = upper($1) AND active
-           AND (starts_at IS NULL OR starts_at <= now()) AND (ends_at IS NULL OR ends_at > now())`,
+           AND (starts_at IS NULL OR starts_at <= now(3)) AND (ends_at IS NULL OR ends_at > now(3))`,
           [code],
         )
       : null;
@@ -87,7 +88,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ path: st
     // Textes et photos du site de vente modifiés dans l'admin (clés sans le préfixe « b: »).
     const origin = process.env.ADMIN_PUBLIC_URL || new URL(req.url).origin;
     await applyDue(); // les publications dont la minute d'attente est passée
-    const rows = await q<{ key: string; kind: string; value: { fr: string; src?: string } }>("SELECT key, kind, value FROM content WHERE site = 'boutique'");
+    const rows = await q<{ key: string; kind: string; value: { fr: string; src?: string } }>("SELECT `key`, kind, value FROM content WHERE site = 'boutique'");
     const texts: Record<string, unknown> = {};
     const media: Record<string, string> = {};
     for (const r of rows) {
@@ -96,18 +97,20 @@ export async function GET(req: Request, { params }: { params: Promise<{ path: st
       } else texts[r.key.replace(/^b:/, "")] = r.value;
     }
     // Coordonnées et réseaux : les mêmes que la vitrine (Paramètres).
-    const settings = await q<{ key: string; value: unknown }>("SELECT key, value FROM settings WHERE key IN ('coordonnees', 'reseaux')");
+    const settings = await q<{ key: string; value: unknown }>("SELECT `key`, value FROM settings WHERE `key` IN ('coordonnees', 'reseaux')");
     return json({ texts, media, settings: Object.fromEntries(settings.map((s) => [s.key, s.value])) });
   }
   if (path !== "compte") return json({ error: "Route inconnue." }, 404);
   const c = await current(req);
   if (!c) return json({ compte: null });
-  const orders = await q<{ number: string; created_at: string; total_dzd: number; status: string; wilaya: string; commune: string; delivery: string; items: { label: string; qty: number; unit_dzd: number }[] }>(
-    `SELECT o.number, o.created_at, o.total_dzd, o.status, o.wilaya, o.commune, o.delivery,
-            (SELECT json_agg(json_build_object('label', i.label, 'qty', i.qty, 'unit_dzd', i.unit_dzd) ORDER BY i.id) FROM order_items i WHERE i.order_id = o.id) AS items
-     FROM orders o WHERE o.customer_id = $1 ORDER BY o.created_at DESC LIMIT 50`,
-    [c.id],
-  );
+  const orders = (await withItems(
+    await q<{ id: number; number: string; created_at: string; total_dzd: number; status: string; wilaya: string; commune: string; delivery: string }>(
+      `SELECT o.id, o.number, o.created_at, o.total_dzd, o.status, o.wilaya, o.commune, o.delivery
+       FROM orders o WHERE o.customer_id = $1 ORDER BY o.created_at DESC LIMIT 50`,
+      [c.id],
+    ),
+    "i.label, i.qty, i.unit_dzd",
+  )) as unknown as { number: string; created_at: string; total_dzd: number; status: string; wilaya: string; commune: string; delivery: string; items: { label: string; qty: number; unit_dzd: number }[] | null }[];
   return json({
     compte: publicCustomer(c),
     // Le détail de préparation n'est pas exposé : un état grossier suffit au client.
@@ -134,13 +137,13 @@ export async function POST(req: Request, { params }: { params: Promise<{ path: s
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return json({ error: "E-mail invalide." }, 400);
     if (String(b.password ?? "").length < 8) return json({ error: "Mot de passe : 8 caractères minimum." }, 400);
     try {
-      const c = await one<Customer>(
-        "INSERT INTO customers (email, name, phone, password_hash) VALUES ($1,$2,$3,$4) RETURNING id, email, name, phone, verified",
-        [email, str("name"), str("phone") || null, hashPassword(String(b.password))],
-      );
+      await q("INSERT INTO customers (email, name, phone, password_hash) VALUES ($1,$2,$3,$4)", [
+        email, str("name"), str("phone") || null, hashPassword(String(b.password)),
+      ]);
+      const c = await one<Customer>("SELECT id, email, name, phone, verified FROM customers WHERE email = $1", [email]);
       return json({ compte: publicCustomer(c!) }, 201, await openSession(c!.id));
     } catch (e) {
-      return json({ error: (e as { code?: string }).code === "23505" ? "Un compte existe déjà avec cet e-mail." : "Inscription impossible." }, 400);
+      return json({ error: isDuplicate(e) ? "Un compte existe déjà avec cet e-mail." : "Inscription impossible." }, 400);
     }
   }
 
@@ -173,8 +176,8 @@ export async function POST(req: Request, { params }: { params: Promise<{ path: s
     if (sent >= 3) return json({ error: "Trop d'envois. Réessayez dans une heure." }, 429);
     const code = String(randomInt(100000, 1000000));
     await q(
-      `UPDATE customers SET verify_code_hash = $2, verify_expires_at = now() + interval '15 minutes',
-       verify_sent = $3, verify_window_at = CASE WHEN $4 THEN verify_window_at ELSE now() END WHERE id = $1`,
+      `UPDATE customers SET verify_code_hash = $2, verify_expires_at = now(3) + INTERVAL 15 MINUTE,
+       verify_sent = $3, verify_window_at = CASE WHEN $4 THEN verify_window_at ELSE now(3) END WHERE id = $1`,
       [c.id, hashPassword(code), sent + 1, Boolean(inHour)],
     );
     await sendMail(c.email, `Votre code VERTEX : ${code}`, `Bonjour ${c.name || ""},\n\nVotre code de vérification : ${code}\nIl est valable 15 minutes.\n\nVERTEX`);
@@ -187,7 +190,7 @@ export async function POST(req: Request, { params }: { params: Promise<{ path: s
     const code = str("code");
     if (!/^\d{6}$/.test(code)) return json({ error: "Code à six chiffres attendu." }, 400);
     const row = await one<{ verify_code_hash: string | null; expired: boolean }>(
-      "SELECT verify_code_hash, (verify_expires_at IS NULL OR verify_expires_at < now()) AS expired FROM customers WHERE id = $1",
+      "SELECT verify_code_hash, (verify_expires_at IS NULL OR verify_expires_at < now(3)) AS expired FROM customers WHERE id = $1",
       [c.id],
     );
     if (!row?.verify_code_hash || row.expired) return json({ error: "Code expiré. Demandez un nouvel envoi." }, 400);
@@ -203,10 +206,8 @@ export async function POST(req: Request, { params }: { params: Promise<{ path: s
       return json({ error: "Code incorrect." }, 400);
     }
     await clearFailures(key);
-    const u = await one<Customer>(
-      "UPDATE customers SET verified = true, verify_code_hash = NULL, verify_expires_at = NULL WHERE id = $1 RETURNING id, email, name, phone, verified",
-      [c.id],
-    );
+    await q("UPDATE customers SET verified = true, verify_code_hash = NULL, verify_expires_at = NULL WHERE id = $1", [c.id]);
+    const u = await one<Customer>("SELECT id, email, name, phone, verified FROM customers WHERE id = $1", [c.id]);
     return json({ ok: true, compte: publicCustomer(u!) });
   }
 

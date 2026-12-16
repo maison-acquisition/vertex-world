@@ -8,7 +8,7 @@ export default async function Page() {
   await requireUser("promotions");
   const promos = await q<Promo>(
     `SELECT p.id, p.code, p.kind, p.amount, p.starts_at, p.ends_at, p.active, p.uses,
-            coalesce((SELECT sum(o.discount_dzd) FROM orders o WHERE o.promo_code = p.code AND o.status <> 'annulee'), 0)::int AS total_discount
+            coalesce((SELECT sum(o.discount_dzd) FROM orders o WHERE o.promo_code = p.code AND o.status <> 'annulee'), 0) AS total_discount
      FROM promos p ORDER BY p.active DESC, p.created_at DESC`,
   );
   return (

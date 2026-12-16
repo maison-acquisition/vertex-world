@@ -18,10 +18,12 @@ export async function createCategory(name: In) {
   if (!fr) return { error: "Le nom en français est obligatoire." };
   const id = slugify(fr);
   if (!id) return { error: "Nom illisible : utilisez des lettres." };
-  if (await one("SELECT 1 FROM categories WHERE id = $1 OR lower(name->>'fr') = lower($2)", [id, fr])) return { error: "Cette catégorie existe déjà." };
-  await q("INSERT INTO categories (id, name, position) VALUES ($1, $2, (SELECT coalesce(max(position), 0) + 1 FROM categories))", [
+  if (await one("SELECT 1 FROM categories WHERE id = $1 OR lower(JSON_UNQUOTE(JSON_EXTRACT(name, '$.fr'))) = lower($2)", [id, fr])) return { error: "Cette catégorie existe déjà." };
+  const last = (await one<{ n: number }>("SELECT coalesce(max(position), 0) AS n FROM categories"))?.n ?? 0;
+  await q("INSERT INTO categories (id, name, position) VALUES ($1, $2, $3)", [
     id,
     merge(null, { fr, ar: name.ar?.trim(), en: name.en?.trim() }),
+    last + 1,
   ]);
   done();
   return { id };
@@ -52,7 +54,7 @@ export async function moveCategory(id: string, dir: -1 | 1) {
 
 export async function deleteCategory(id: string) {
   await requireUser("categories");
-  const n = await one<{ n: number }>("SELECT count(*)::int n FROM products WHERE category = $1", [id]);
+  const n = await one<{ n: number }>("SELECT count(*) n FROM products WHERE category = $1", [id]);
   if (n?.n) return { error: `Impossible : ${n.n} produit${n.n > 1 ? "s sont" : " est"} encore dans cette catégorie. Déplacez-les d'abord.` };
   await q("DELETE FROM categories WHERE id = $1", [id]);
   done();

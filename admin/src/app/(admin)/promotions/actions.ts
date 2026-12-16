@@ -1,7 +1,7 @@
 "use server";
 import { revalidatePath } from "next/cache";
 import { requireUser } from "@/lib/auth";
-import { q } from "@/lib/db";
+import { exec, q } from "@/lib/db";
 
 export type PromoInput = { code: string; kind: "pourcent" | "montant"; amount: number; starts_at: string; ends_at: string };
 
@@ -34,7 +34,7 @@ export async function togglePromo(id: number, active: boolean) {
 /** Un code déjà utilisé reste visible sur les commandes passées : on ne supprime que les codes jamais servis. */
 export async function deletePromo(id: number) {
   await requireUser("promotions");
-  const r = await q<{ id: number }>("DELETE FROM promos WHERE id = $1 AND uses = 0 RETURNING id", [id]);
+  const r = await exec("DELETE FROM promos WHERE id = $1 AND uses = 0", [id]);
   revalidatePath("/promotions");
-  return r.length ? { ok: true } : { error: "Ce code a déjà servi : désactivez-le plutôt (les commandes passées le gardent)." };
+  return r.rowCount ? { ok: true } : { error: "Ce code a déjà servi : désactivez-le plutôt (les commandes passées le gardent)." };
 }

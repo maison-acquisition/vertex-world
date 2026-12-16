@@ -5,7 +5,7 @@ import { q } from "@/lib/db";
 
 export async function markRead(id: number, read: boolean) {
   await requireUser("messages");
-  await q("UPDATE messages SET read = $2 WHERE id = $1", [id, read]);
+  await q("UPDATE messages SET `read` = $2 WHERE id = $1", [id, read]);
   revalidatePath("/", "layout"); // le compteur du menu bouge aussi
 }
 

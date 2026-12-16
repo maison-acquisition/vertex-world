@@ -26,7 +26,7 @@ export async function listPosts() {
 export async function publicPosts(limit = 60) {
   return q<Post>(
     `SELECT id, pinned, publish_at, body, media FROM posts
-     WHERE status = 'publie' AND publish_at <= now()
+     WHERE status = 'publie' AND publish_at <= now(3)
      ORDER BY pinned DESC, publish_at DESC LIMIT $1`,
     [limit],
   );

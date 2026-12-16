@@ -1,6 +1,6 @@
 import "server-only";
 import { createHash, randomBytes } from "node:crypto";
-import { one, q } from "./db";
+import { exec, one, q } from "./db";
 
 const sha = (s: string) => createHash("sha256").update(s).digest("hex");
 
@@ -17,8 +17,10 @@ export async function createApiKey(name: string, canWrite: boolean, userId: numb
 export async function checkApiKey(req: Request) {
   const raw = req.headers.get("authorization")?.replace(/^Bearer\s+/i, "") || req.headers.get("x-api-key") || "";
   if (!raw.startsWith("vx_")) return null;
-  return one<{ id: number; name: string; can_write: boolean }>(
-    "UPDATE api_keys SET last_used_at = now() WHERE key_hash = $1 AND revoked_at IS NULL RETURNING id, name, can_write",
+  const key = await one<{ id: number; name: string; can_write: boolean }>(
+    "SELECT id, name, can_write FROM api_keys WHERE key_hash = $1 AND revoked_at IS NULL",
     [sha(raw)],
   );
+  if (key) await exec("UPDATE api_keys SET last_used_at = now(3) WHERE id = $1", [key.id]);
+  return key;
 }

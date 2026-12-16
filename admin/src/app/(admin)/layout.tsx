@@ -11,8 +11,8 @@ export default async function AdminLayout({ children }: { children: React.ReactN
   const user = await requireUser();
   const items = modulesOf(user.role).map(({ id, href, label, court, partie }) => ({ id, href, label, court, partie }));
   const c = await one<{ nouvelles: number; messages: number }>(
-    `SELECT (SELECT count(*) FROM orders WHERE status = 'nouvelle')::int AS nouvelles,
-            (SELECT count(*) FROM messages WHERE NOT read)::int AS messages`,
+    `SELECT (SELECT count(*) FROM orders WHERE status = 'nouvelle') AS nouvelles,
+            (SELECT count(*) FROM messages WHERE NOT \`read\`) AS messages`,
   );
   return (
     <div className="app">

@@ -17,7 +17,7 @@ export type EventName = keyof typeof EVENTS;
 export async function emit(event: EventName, data: unknown) {
   let hooks: { id: number; url: string; secret: string }[] = [];
   try {
-    hooks = await q("SELECT id, url, secret FROM webhooks WHERE active AND $1 = ANY(events)", [event]);
+    hooks = await q("SELECT id, url, secret FROM webhooks WHERE active AND JSON_CONTAINS(events, JSON_QUOTE($1))", [event]);
   } catch {
     return;
   }
@@ -42,7 +42,7 @@ export async function emit(event: EventName, data: unknown) {
       } catch (e) {
         error = (e as Error).message;
       }
-      await q("UPDATE webhooks SET last_status = $2, last_error = $3, last_at = now() WHERE id = $1", [h.id, status, error]).catch(() => {});
+      await q("UPDATE webhooks SET last_status = $2, last_error = $3, last_at = now(3) WHERE id = $1", [h.id, status, error]).catch(() => {});
     }),
   );
 }

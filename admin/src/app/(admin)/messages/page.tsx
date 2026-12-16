@@ -10,9 +10,9 @@ const FILTRES = { tous: "Tous", nonlus: "Non lus", contact: "Contact", revendeur
 export default async function Page({ searchParams }: { searchParams: Promise<{ f?: string }> }) {
   await requireUser("messages");
   const f = ((await searchParams).f ?? "tous") as keyof typeof FILTRES;
-  const where = f === "nonlus" ? "WHERE NOT read" : f === "contact" || f === "revendeur" ? "WHERE kind = $1" : "";
+  const where = f === "nonlus" ? "WHERE NOT `read`" : f === "contact" || f === "revendeur" ? "WHERE kind = $1" : "";
   const messages = await q<Message>(
-    `SELECT id, kind, payload, read, created_at FROM messages ${where} ORDER BY created_at DESC LIMIT 200`,
+    `SELECT id, kind, payload, \`read\`, created_at FROM messages ${where} ORDER BY created_at DESC LIMIT 200`,
     f === "contact" || f === "revendeur" ? [f] : [],
   );
   return (

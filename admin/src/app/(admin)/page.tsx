@@ -7,11 +7,11 @@ export const metadata = { title: "Accueil" };
 export default async function Page() {
   const user = await requireUser("accueil");
   const c = await one<{ nouvelles: number; jour: number; ca: number; messages: number; posts: number }>(
-    `SELECT (SELECT count(*) FROM orders WHERE status = 'nouvelle')::int AS nouvelles,
-            (SELECT count(*) FROM orders WHERE created_at >= date_trunc('day', now()))::int AS jour,
-            (SELECT coalesce(sum(total_dzd), 0) FROM orders WHERE status = 'livree' AND updated_at >= date_trunc('month', now()))::int AS ca,
-            (SELECT count(*) FROM messages WHERE NOT read)::int AS messages,
-            (SELECT count(*) FROM posts WHERE status = 'publie')::int AS posts`,
+    `SELECT (SELECT count(*) FROM orders WHERE status = 'nouvelle') AS nouvelles,
+            (SELECT count(*) FROM orders WHERE created_at >= CURRENT_DATE) AS jour,
+            (SELECT coalesce(sum(total_dzd), 0) FROM orders WHERE status = 'livree' AND updated_at >= DATE_FORMAT(CURRENT_DATE, '%Y-%m-01')) AS ca,
+            (SELECT count(*) FROM messages WHERE NOT \`read\`) AS messages,
+            (SELECT count(*) FROM posts WHERE status = 'publie') AS posts`,
   );
   return (
     <>

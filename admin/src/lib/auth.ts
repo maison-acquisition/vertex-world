@@ -27,10 +27,10 @@ const sha = (s: string) => createHash("sha256").update(s).digest("hex");
 
 export async function createSession(userId: number) {
   const token = randomBytes(32).toString("base64url");
-  await q("INSERT INTO sessions (token_hash, user_id, expires_at) VALUES ($1, $2, now() + $3::interval)", [
+  await q("INSERT INTO sessions (token_hash, user_id, expires_at) VALUES ($1, $2, now(3) + INTERVAL $3 DAY)", [
     sha(token),
     userId,
-    `${DAYS} days`,
+    DAYS,
   ]);
   (await cookies()).set(COOKIE, token, {
     httpOnly: true,
@@ -53,7 +53,7 @@ export async function currentUser(): Promise<User | null> {
   if (!token) return null;
   return one<User>(
     `SELECT u.id, u.email, u.name, u.role FROM sessions s JOIN users u ON u.id = s.user_id
-     WHERE s.token_hash = $1 AND s.expires_at > now() AND u.active`,
+     WHERE s.token_hash = $1 AND s.expires_at > now(3) AND u.active`,
     [sha(token)],
   );
 }
